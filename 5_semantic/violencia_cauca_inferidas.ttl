@@ -1,0 +1,1024 @@
+@prefix ex: <https://cireyesa.github.io/lod-violencia-cauca/vocab#> .
+@prefix schema: <http://schema.org/> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0001> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0004> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0005> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0006> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0007> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0008> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19318> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0009> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0010> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0012> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0013> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19075> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0014> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19513> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0015> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0016> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0017> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0018> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19573> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0019> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19300> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0020> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0021> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19418> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0022> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19780> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0029> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0030> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19585> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0032> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0035> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0037> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19100> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0040> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0041> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0042> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0043> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0046> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19622> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0051> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0052> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19780> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0056> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0058> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0059> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0061> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0062> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19780> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0063> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19256> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0068> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0069> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0070> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0071> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19075> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0072> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19517> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0073> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0076> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19743> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0080> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19517> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0081> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0082> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0083> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19075> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0085> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0086> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0087> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0089> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0090> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0091> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0093> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19364> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0094> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0095> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19355> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0097> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0098> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0099> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0100> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0101> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0102> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0103> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19824> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0104> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0105> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0106> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0107> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19780> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0109> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0110> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0111> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0113> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0115> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0119> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0120> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0121> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0123> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19455> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0124> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0125> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0131> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0132> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0134> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0136> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0137> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0138> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0141> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0142> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0143> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0144> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19318> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0145> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0146> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0147> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0150> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0151> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19137> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0152> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0154> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0156> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19780> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0158> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0160> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19318> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0161> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19355> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0162> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19300> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0164> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0166> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0167> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0168> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19137> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0171> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0172> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0173> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0175> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0177> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19780> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0178> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0181> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0182> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0186> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0187> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0188> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0192> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0193> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0194> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0198> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19075> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0200> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0201> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19743> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0202> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19364> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0204> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0205> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0207> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0208> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0209> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0213> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0216> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0219> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0220> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19418> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0224> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19318> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0226> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0228> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0238> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0243> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19256> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0244> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0250> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19760> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0254> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0256> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0257> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0263> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0271> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19137> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0274> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0277> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19743> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0280> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19355> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0288> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19355> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0289> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19622> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0297> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0300> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19318> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0301> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0303> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0306> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19256> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0310> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0313> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0317> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0323> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0328> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0334> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0335> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0341> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0342> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0343> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0347> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19807> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0348> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19418> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0349> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19455> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/hecho/N0354> a schema:Event ;
+    schema:location <https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> ;
+    ex:ocurrioEnRegion <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19100> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19513> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19573> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19585> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19760> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19807> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19824> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19300> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19364> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19455> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19517> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19622> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19137> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19256> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19418> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19743> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19075> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19355> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19318> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19780> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19473> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19142> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19532> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19821> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19001> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19130> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19110> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19698> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19050> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/municipio/19212> a schema:AdministrativeArea,
+        schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19>,
+        <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> ;
+    ex:dentroDe <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19> a schema:Place ;
+    schema:containedInPlace <https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> .
+
+<https://cireyesa.github.io/lod-violencia-cauca/id/pais/CO> a schema:Place .
+

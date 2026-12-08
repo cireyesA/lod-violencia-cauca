@@ -1,0 +1,84 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "url": "etiquetadas.csv",
+  "dc:title": "Noticias etiquetadas sobre violencia armada en el Cauca",
+  "dc:license": "https://creativecommons.org/licenses/by/4.0/",
+  "dc:source": "https://doi.org/10.5281/zenodo.24040936",
+  "tableSchema": {
+    "columns": [
+      {
+        "name": "id_etiquetada",
+        "titles": "id_etiquetada",
+        "datatype": "string",
+        "dc:description": "Identificador de la noticia etiquetada."
+      },
+      {
+        "name": "id_candidata",
+        "titles": "id_candidata",
+        "datatype": "string",
+        "dc:description": "Identificador en candidatas.csv."
+      },
+      {
+        "name": "url",
+        "titles": "url",
+        "datatype": "string",
+        "dc:description": "Dirección de la noticia."
+      },
+      {
+        "name": "medio",
+        "titles": "medio",
+        "datatype": "string",
+        "dc:description": "Medio que publicó la noticia."
+      },
+      {
+        "name": "fecha_publicacion",
+        "titles": "fecha_publicacion",
+        "datatype": "date",
+        "dc:description": "Fecha de publicación (ISO 8601)."
+      },
+      {
+        "name": "relevante",
+        "titles": "relevante",
+        "datatype": "integer",
+        "dc:description": "1 si la noticia reporta un hecho de violencia armada ocurrido en el Cauca (guía de etiquetado)."
+      },
+      {
+        "name": "modalidad",
+        "titles": "modalidad",
+        "datatype": "string",
+        "dc:description": "Modalidad del hecho según el CNMH, más la categoría propia 'Otro hecho del conflicto'. Solo si relevante = 1."
+      },
+      {
+        "name": "municipio",
+        "titles": "municipio",
+        "datatype": "string",
+        "dc:description": "Municipio del Cauca donde ocurrió el hecho. Solo si relevante = 1."
+      },
+      {
+        "name": "cod_divipola",
+        "titles": "cod_divipola",
+        "datatype": "string",
+        "dc:description": "Código DIVIPOLA del municipio (DANE). Vacío si el municipio no se menciona."
+      },
+      {
+        "name": "mes_correcto",
+        "titles": "mes_correcto",
+        "datatype": "string",
+        "dc:description": "Sí si el mes de publicación es el mes del hecho."
+      },
+      {
+        "name": "mes_real",
+        "titles": "mes_real",
+        "datatype": "string",
+        "dc:description": "Mes del hecho cuando no coincide con el de publicación."
+      },
+      {
+        "name": "mes_hecho",
+        "titles": "mes_hecho",
+        "datatype": "string",
+        "dc:description": "Mes del hecho ya resuelto: el de publicación si mes_correcto = Sí, si no mes_real. Solo si relevante = 1."
+      }
+    ],
+    "primaryKey": "id_etiquetada"
+  }
+}

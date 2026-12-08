@@ -1,0 +1,103 @@
+# Consultas SPARQL de ejemplo sobre violencia_cauca_completo.ttl
+# Cada bloque empieza con "# ---" y una línea "# nombre: descripción".
+
+# ---
+# q1_hechos_por_modalidad: número de hechos por modalidad y grupo (jerarquía SKOS)
+PREFIX ex:   <https://cireyesa.github.io/lod-violencia-cauca/vocab#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+SELECT ?grupo ?modalidad (COUNT(?h) AS ?hechos) WHERE {
+  ?h a ex:HechoViolenciaArmada ; ex:modalidad ?m .
+  ?m skos:prefLabel ?modalidad .
+  OPTIONAL { ?m skos:broader/skos:prefLabel ?g }
+  BIND(COALESCE(?g, "Sin grupo") AS ?grupo)
+}
+GROUP BY ?grupo ?modalidad
+ORDER BY ?grupo DESC(?hechos)
+
+# ---
+# q2_tasa_por_municipio: hechos, población enlazada (Wikidata) y tasa por 100.000 hab.
+PREFIX ex:     <https://cireyesa.github.io/lod-violencia-cauca/vocab#>
+PREFIX schema: <http://schema.org/>
+PREFIX wdt:    <http://www.wikidata.org/prop/direct/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+SELECT ?municipio ?hechos ?poblacion ?tasa ?nivel ?wikidata WHERE {
+  ?mun a ex:Municipio ; schema:name ?municipio ; ex:numeroHechos ?hechos .
+  OPTIONAL { ?mun wdt:P1082 ?poblacion ; ex:tasaHechosPor100k ?tasa ; ex:nivelRegistro ?nivel }
+  OPTIONAL { ?mun owl:sameAs ?wikidata FILTER(STRSTARTS(STR(?wikidata), "http://www.wikidata.org/")) }
+}
+ORDER BY DESC(?tasa)
+
+# ---
+# q3_tasa_calculada_en_sparql: la misma tasa, calculada dentro de la consulta
+PREFIX ex:  <https://cireyesa.github.io/lod-violencia-cauca/vocab#>
+PREFIX schema: <http://schema.org/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+SELECT ?municipio (COUNT(?h) AS ?hechos) ?poblacion
+       ((COUNT(?h) * 100000 / ?poblacion) AS ?tasa_por_100k) WHERE {
+  ?h a ex:HechoViolenciaArmada ; ex:ocurrioEn ?mun .
+  ?mun schema:name ?municipio ; wdt:P1082 ?poblacion .
+}
+GROUP BY ?municipio ?poblacion
+ORDER BY DESC(?tasa_por_100k)
+
+# ---
+# q4_hechos_por_medio: noticias relevantes por medio y su proporción
+PREFIX ex:     <https://cireyesa.github.io/lod-violencia-cauca/vocab#>
+PREFIX schema: <http://schema.org/>
+SELECT ?medio (COUNT(?n) AS ?noticias) (SUM(IF(?r, 1, 0)) AS ?relevantes)
+       ((ROUND(SUM(IF(?r, 1, 0)) * 1000 / COUNT(?n)) / 10) AS ?porcentaje) WHERE {
+  ?n a schema:NewsArticle ; schema:publisher/schema:name ?medio ; ex:relevante ?r .
+}
+GROUP BY ?medio
+ORDER BY DESC(?noticias)
+
+# ---
+# q5_inferencia_region: hechos en el Cauca y en Colombia obtenidos por inferencia
+# (ex:ocurrioEnRegion no está en los datos: sale de la cadena ocurrioEn ∘ dentroDe)
+PREFIX ex:     <https://cireyesa.github.io/lod-violencia-cauca/vocab#>
+PREFIX schema: <http://schema.org/>
+SELECT ?region (COUNT(DISTINCT ?h) AS ?hechos) WHERE {
+  ?h a schema:Event .
+  { ?h ex:ocurrioEnRegion ?r } UNION { ?h ex:ocurrioEn ?r . ?r a schema:AdministrativeArea . FILTER NOT EXISTS { ?r a ex:Municipio } }
+  ?r schema:name ?region .
+}
+GROUP BY ?region
+
+# ---
+# q6_hechos_por_anio: serie anual de hechos según el mes del hecho
+PREFIX ex: <https://cireyesa.github.io/lod-violencia-cauca/vocab#>
+SELECT ?anio (COUNT(?h) AS ?hechos) WHERE {
+  ?h a ex:HechoViolenciaArmada ; ex:mesHecho ?mes .
+  BIND(SUBSTR(STR(?mes), 1, 4) AS ?anio)
+}
+GROUP BY ?anio
+ORDER BY ?anio
+
+# ---
+# q7_federada_wikidata: consulta federada (ejecutar en Fuseki o GraphDB con internet).
+# Trae de Wikidata, en vivo, la altitud y las coordenadas de cada municipio enlazado.
+PREFIX ex:     <https://cireyesa.github.io/lod-violencia-cauca/vocab#>
+PREFIX schema: <http://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX wdt:    <http://www.wikidata.org/prop/direct/>
+SELECT ?municipio ?hechos ?altitud ?coordenadas WHERE {
+  ?mun a ex:Municipio ; schema:name ?municipio ; ex:numeroHechos ?hechos ; owl:sameAs ?wd .
+  FILTER(STRSTARTS(STR(?wd), "http://www.wikidata.org/entity/"))
+  SERVICE <https://query.wikidata.org/sparql> {
+    OPTIONAL { ?wd wdt:P2044 ?altitud }
+    OPTIONAL { ?wd wdt:P625 ?coordenadas }
+  }
+}
+ORDER BY DESC(?hechos)
+
+# ---
+# q8_metadatos_dublin_core: los elementos Dublin Core del dataset (los mismos del README de Zenodo)
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX dcat:    <http://www.w3.org/ns/dcat#>
+SELECT ?elemento ?valor WHERE {
+  ?ds a dcat:Dataset ; ?p ?v .
+  FILTER(STRSTARTS(STR(?p), STR(dcterms:)))
+  BIND(STRAFTER(STR(?p), STR(dcterms:)) AS ?elemento)
+  BIND(STR(?v) AS ?valor)
+}
+ORDER BY ?elemento

@@ -1,0 +1,31 @@
+archivo,columna,tipo,descripcion,valores
+candidatas.csv,id_candidata,texto,Identificador de la noticia candidata.,C0001 a C4108
+candidatas.csv,url,texto,Dirección de la noticia en el sitio del medio.,URL
+candidatas.csv,medio,texto,Medio que publicó la noticia.,El Tiempo; Proclama; La Campana
+candidatas.csv,fecha_publicacion,fecha,Fecha de publicación de la noticia (ISO 8601). No es la fecha del hecho.,2016-01-01 a 2026-10-31
+candidatas.csv,mes_publicacion,texto,Mes de publicación (ISO 8601).,AAAA-MM
+candidatas.csv,etiquetada,entero,1 si la noticia está en la muestra etiquetada a mano.,0; 1
+candidatas.csv,id_etiquetada,texto,Identificador en etiquetadas.csv. Vacío si no se etiquetó.,N0001 a N0355
+etiquetadas.csv,id_etiquetada,texto,Identificador de la noticia etiquetada.,N0001 a N0355
+etiquetadas.csv,id_candidata,texto,Identificador en candidatas.csv.,C0001 a C4108
+etiquetadas.csv,url,texto,Dirección de la noticia.,URL
+etiquetadas.csv,medio,texto,Medio que publicó la noticia.,El Tiempo; Proclama; La Campana
+etiquetadas.csv,fecha_publicacion,fecha,Fecha de publicación (ISO 8601).,AAAA-MM-DD
+etiquetadas.csv,relevante,entero,1 si la noticia reporta un hecho de violencia armada ocurrido en el Cauca (guía de etiquetado).,0; 1
+etiquetadas.csv,modalidad,texto,"Modalidad del hecho según el CNMH, más la categoría propia 'Otro hecho del conflicto'. Solo si relevante = 1.",12 categorías de la guía
+etiquetadas.csv,municipio,texto,Municipio del Cauca donde ocurrió el hecho. Solo si relevante = 1.,42 municipios; No se menciona
+etiquetadas.csv,cod_divipola,texto,Código DIVIPOLA del municipio (DANE). Vacío si el municipio no se menciona.,19001 a 19845
+etiquetadas.csv,mes_correcto,texto,Sí si el mes de publicación es el mes del hecho.,Sí; No
+etiquetadas.csv,mes_real,texto,Mes del hecho cuando no coincide con el de publicación.,AAAA-MM
+etiquetadas.csv,mes_hecho,texto,"Mes del hecho ya resuelto: el de publicación si mes_correcto = Sí, si no mes_real. Solo si relevante = 1.",AAAA-MM
+revision_descartadas.csv,url,texto,Dirección de una noticia descartada por el filtro.,URL
+revision_descartadas.csv,medio,texto,Medio.,El Tiempo; Proclama; La Campana
+revision_descartadas.csv,fecha_publicacion,fecha,Fecha del índice del medio (ISO 8601).,AAAA-MM-DD
+revision_descartadas.csv,es_violencia_armada,texto,Veredicto de la revisión manual: Sí si era violencia armada en el Cauca y el filtro la descartó por error.,Sí; No
+reetiquetado.csv,id_etiquetada,texto,Identificador de la noticia reetiquetada.,N0001 a N0355
+reetiquetado.csv,relevante_1,entero,Relevancia en el primer etiquetado.,0; 1
+reetiquetado.csv,relevante_2,entero,Relevancia en el reetiquetado a ciegas.,0; 1
+reetiquetado.csv,modalidad_1,texto,Modalidad en el primer etiquetado.,12 categorías de la guía
+reetiquetado.csv,modalidad_2,texto,Modalidad en el reetiquetado.,12 categorías de la guía
+reetiquetado.csv,municipio_1,texto,Municipio en el primer etiquetado.,42 municipios; No se menciona
+reetiquetado.csv,municipio_2,texto,Municipio en el reetiquetado.,42 municipios; No se menciona

@@ -1,0 +1,356 @@
+id_etiquetada,id_candidata,url,medio,fecha_publicacion,relevante,modalidad,municipio,cod_divipola,mes_correcto,mes_real,mes_hecho
+N0001,C2214,https://www.eltiempo.com/colombia/otras-ciudades/escalada-terrorista-en-cauca-y-valle-del-cauca-deja-7-muertos-tras-ataque-con-pipeta-a-bus-en-cajibio-hay-afectaciones-en-un-corredor-clave-del-pais-3550864,El Tiempo,2026-04-25,1,Atentado terrorista,Cajibío,19130,Sí,,2026-04
+N0002,C2073,https://www.eltiempo.com/colombia/cali/una-vecina-una-desaparicion-y-un-final-feliz-la-carrera-contra-el-tiempo-por-una-nina-de-2-anos-secuestrada-en-florida-y-hallada-en-el-cauca-3527310,El Tiempo,2026-01-26,0,,,,,,
+N0003,C1395,https://www.eltiempo.com/colombia/medellin/el-es-hombre-con-el-que-vieron-por-ultima-vez-a-nina-desaparecida-en-dabeiba-antioquia-lo-capturaron-en-cauca-3365173,El Tiempo,2024-07-23,0,,,,,,
+N0004,C2153,https://www.eltiempo.com/colombia/cali/ataque-con-explosivos-en-la-via-panamericana-cuatro-soldados-heridos-en-zona-del-sur-del-cauca-lo-que-se-sabe-3539078,El Tiempo,2026-03-10,1,"Minas antipersonal, MUSE o AEI",Patía,19532,Sí,,2026-03
+N0005,C1059,https://www.eltiempo.com/colombia/otras-ciudades/cauca-en-una-finca-asesinan-a-padre-de-candidato-a-la-alcaldia-de-caloto-810677,El Tiempo,2023-09-28,1,Asesinato selectivo,Caloto,19142,Sí,,2023-09
+N0006,C2476,https://www.eltiempo.com/economia/sectores/atentado-contra-el-peaje-el-bordo-en-el-cauca-dejo-cinco-trabajadores-heridos-3592995,El Tiempo,2026-10-12,1,Daño a bienes civiles,Patía,19532,Sí,,2026-10
+N0007,C1911,https://www.eltiempo.com/colombia/cali/quien-era-el-subintendente-de-policia-que-murio-horas-despues-del-tercer-ataque-en-una-semana-en-el-patia-cauca-3487773,El Tiempo,2025-09-04,1,Acciones bélicas,Patía,19532,Sí,,2025-09
+N0008,C0811,https://www.eltiempo.com/colombia/otras-ciudades/cauca-rechazo-por-cuatro-asesinatos-en-guapi-en-un-dia-682104,El Tiempo,2022-06-22,1,Asesinato selectivo,Guapí,19318,Sí,,2022-06
+N0009,C0860,https://www.eltiempo.com/colombia/otras-ciudades/cauca-desconocidos-asesinan-a-soldado-tras-sacarlo-de-una-fiesta-695052,El Tiempo,2022-08-16,1,Asesinato selectivo,Buenos Aires,19110,Sí,,2022-08
+N0010,C1919,https://www.eltiempo.com/justicia/cortes/un-soldado-fue-asesinado-y-otros-cinco-resultaron-heridos-tras-un-ataque-con-explosivos-de-las-disidencias-en-el-patia-cauca-3504545,El Tiempo,2025-10-30,1,"Minas antipersonal, MUSE o AEI",Patía,19532,Sí,,2025-10
+N0011,C0573,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/jesus-antonio-quintana-garcia-espanol-secuestrado-en-cauca-553373,El Tiempo,2020-12-07,0,,,,,,
+N0012,C0446,https://www.eltiempo.com/colombia/cali/rechazo-por-el-asesinato-de-un-guarda-indigena-en-el-norte-del-cauca-458312,El Tiempo,2020-02-03,1,Asesinato selectivo,Santander de Quilichao,19698,Sí,,2020-02
+N0013,C0671,https://www.eltiempo.com/colombia/otras-ciudades/masacre-en-el-cauca-asesinan-a-tres-jovenes-600658,El Tiempo,2021-07-03,1,Asesinato selectivo,Balboa,19075,Sí,,2021-07
+N0014,C1996,https://www.eltiempo.com/colombia/cali/quien-era-el-trabajador-asesinado-durante-labores-de-cosecha-de-cana-de-azucar-en-el-cauca-revelan-mas-detalles-del-crimen-en-norte-de-la-region-3507975,El Tiempo,2025-11-11,1,Asesinato selectivo,Padilla,19513,Sí,,2025-11
+N0015,C1698,https://www.eltiempo.com/colombia/otras-ciudades/nuevo-ataque-de-disidentes-a-la-policia-en-corinto-en-el-norte-del-cauca-adulta-mayor-quedo-herida-3446126,El Tiempo,2025-04-19,1,Acciones bélicas,Corinto,19212,Sí,,2025-04
+N0016,C0197,https://www.eltiempo.com/colombia/otras-ciudades/onic-pide-aclarar-asesinato-de-lider-indigena-en-cauca-240466,El Tiempo,2018-07-06,1,Asesinato selectivo,Caloto,19142,No,2018-06,2018-06
+N0017,C1317,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/artilleria-pesada-misiles-spike-y-avion-fantasma-parte-de-la-ofensiva-contra-disidencias-en-cauca-3340387,El Tiempo,2024-05-06,1,Acciones bélicas,No se menciona,,Sí,,2024-05
+N0018,C1883,https://www.eltiempo.com/colombia/otras-ciudades/asesinaron-a-uniformado-de-la-policia-con-arma-de-fuego-en-puerto-tejada-cauca-los-hechos-quedaron-registrados-en-videos-3492451,El Tiempo,2025-09-19,1,Acciones bélicas,Puerto Tejada,19573,Sí,,2025-09
+N0019,C0451,https://www.eltiempo.com/colombia/cali/rechazo-por-asesinato-de-dirigente-sindical-en-norte-del-cauca-472232,El Tiempo,2020-03-13,1,Asesinato selectivo,Guachené,19300,Sí,,2020-03
+N0020,C1611,https://www.eltiempo.com/colombia/otras-ciudades/alerta-reportan-el-asesinato-de-un-reconocido-lider-politico-en-el-centro-del-cauca-3429450,El Tiempo,2025-02-22,1,Asesinato selectivo,Cajibío,19130,Sí,,2025-02
+N0021,C1478,https://www.eltiempo.com/colombia/cali/entre-las-victimas-asesinadas-en-el-naya-entre-cauca-y-valle-estaba-tatin-un-presunto-cabecilla-del-frente-jaime-martinez-de-las-farc-3379793,El Tiempo,2024-09-10,1,Masacre,López de Micay,19418,Sí,,2024-09
+N0022,C1422,https://www.eltiempo.com/colombia/otras-ciudades/nuevos-ataques-con-drones-a-militares-en-cauca-dejan-tres-uniformados-heridos-3360611,El Tiempo,2024-07-10,1,Acciones bélicas,Suárez,19780,Sí,,2024-07
+N0023,C0436,https://www.eltiempo.com/colombia/cali/el-vehiculo-que-exploto-en-el-cauca-transportaba-explosivos-segun-mindefensa-463546,El Tiempo,2020-02-18,0,,,,,,
+N0024,C0189,https://www.eltiempo.com/colombia/cali/hallan-asesinada-a-una-tuluena-en-el-norte-del-cauca-246658,El Tiempo,2018-07-24,0,,,,,,
+N0025,C1954,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/la-banda-en-cauca-senalada-del-secuestro-de-dos-paraguayos-uno-de-ellos-es-un-exarquero-de-futbol-y-pedian-65-mil-dolares-por-su-rescate-3496235,El Tiempo,2025-10-02,0,,,,,,
+N0026,C1280,https://www.eltiempo.com/politica/gobierno/presidente-petro-condecoro-a-policias-que-repelieron-ataque-en-miranda-y-anuncian-200-militares-mas-para-seguridad-del-cauca-3345871,El Tiempo,2024-05-23,0,,,,,,
+N0027,C1100,https://www.eltiempo.com/colombia/otras-ciudades/alcalde-de-cauca-ejercito-nacional-conto-lo-que-paso-antes-del-ataque-803865,El Tiempo,2023-09-07,0,,,,,,
+N0028,C0555,https://www.eltiempo.com/colombia/cali/asesino-en-serie-colombiano-en-chile-familia-del-cauca-pide-ayuda-para-repatriar-a-una-victima-548325,El Tiempo,2020-11-11,0,,,,,,
+N0029,C1308,https://www.eltiempo.com/colombia/otras-ciudades/disidencia-de-las-farc-habria-advertido-a-policia-no-patrullar-en-santander-de-quilichao-3343451,El Tiempo,2024-05-16,1,Otro hecho del conflicto,Santander de Quilichao,19698,Sí,,2024-05
+N0030,C2305,https://www.eltiempo.com/colombia/cali/quien-era-el-lider-indigena-y-ambientalista-que-fue-asesinado-durante-ataque-armado-en-purace-cauca-3566084,El Tiempo,2026-06-22,1,Asesinato selectivo,Puracé,19585,Sí,,2026-06
+N0031,C2275,https://www.eltiempo.com/colombia/pruebas-de-supervivencia-militares-secuestrados-en-cauca-por-disidencias-de-ivan-mordisco-reclaman-respuestas-del-estado-nos-sentimos-solos-3555664,El Tiempo,2026-05-14,0,,,,,,
+N0032,C0756,https://www.eltiempo.com/colombia/otras-ciudades/asesinan-a-menor-de-edad-indigena-en-ataque-armado-en-el-cauca-645217,El Tiempo,2022-01-16,1,Asesinato selectivo,Buenos Aires,19110,Sí,,2022-01
+N0033,C0519,https://www.eltiempo.com/colombia/cali/en-narino-y-cauca-asesinaron-a-indigena-awa-y-a-lider-campesino-526504,El Tiempo,2020-08-06,0,,,,,,
+N0034,C1914,https://www.eltiempo.com/colombia/cali/secuestro-de-hijo-de-gerente-de-licorera-del-cauca-se-activo-plan-en-la-region-y-en-valle-delincuentes-se-llevaron-al-adolescente-a-la-montana-3487280,El Tiempo,2025-09-03,0,,,,,,
+N0035,C0765,https://www.eltiempo.com/colombia/otras-ciudades/dos-mujeres-fueron-raptadas-y-asesinadas-en-el-cauca-652128,El Tiempo,2022-02-16,1,Asesinato selectivo,Morales,19473,Sí,,2022-02
+N0036,C0787,https://www.eltiempo.com/colombia/otras-ciudades/autoridades-desactivan-camion-con-explosivos-en-el-norte-del-cauca-655110,El Tiempo,2022-03-01,0,,,,,,
+N0037,C1832,https://www.eltiempo.com/colombia/cali/dos-civiles-muertos-en-medio-de-enfrentamientos-entre-eln-y-disidentes-en-cauca-sos-la-gente-esta-confinada-3468197,El Tiempo,2025-07-02,1,Acciones bélicas,Bolívar,19100,Sí,,2025-07
+N0038,C0112,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/disidencias-de-farc-en-narino-y-cauca-158940,El Tiempo,2017-12-05,0,,,,,,
+N0039,C2408,https://www.eltiempo.com/colombia/medellin/incautaron-2-5-toneladas-de-marihuana-vendida-por-las-disidencias-del-cauca-a-la-banda-los-triana-la-droga-seria-distribuida-en-el-valle-de-aburra-3589820,El Tiempo,2026-09-29,0,,,,,,
+N0040,C1623,https://www.eltiempo.com/colombia/otras-ciudades/atentado-en-zona-rural-de-cauca-hombres-armados-acecharon-a-un-lider-y-guardia-indigena-hasta-que-lo-asesinaron-3425680,El Tiempo,2025-02-10,1,Asesinato selectivo,Toribío,19821,Sí,,2025-02
+N0041,C1918,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ministro-de-defensa-visito-a-soldados-heridos-en-ataque-en-el-patia-cauca-3505077,El Tiempo,2025-10-31,1,"Minas antipersonal, MUSE o AEI",Patía,19532,Sí,,2025-10
+N0042,C1335,https://www.eltiempo.com/colombia/otras-ciudades/hallan-cuerpo-de-comunero-indigena-que-habia-sido-secuestrado-hace-cinco-dias-en-el-cauca-3357341,El Tiempo,2024-06-28,1,Asesinato selectivo,Caloto,19142,Sí,,2024-06
+N0043,C0255,https://www.eltiempo.com/colombia/cali/muere-policia-en-corinto-por-ataque-a-patrulla-315218,El Tiempo,2019-01-16,1,Acciones bélicas,Corinto,19212,Sí,,2019-01
+N0044,C1338,https://www.eltiempo.com/colombia/medellin/ejercito-rescata-a-un-hombre-que-habria-sido-secuestrado-en-el-bajo-cauca-antioqueno-3356085,El Tiempo,2024-06-25,0,,,,,,
+N0045,C1352,https://www.eltiempo.com/colombia/otras-ciudades/disidencias-de-las-farc-en-cauca-envian-a-la-carcel-a-senalado-asesino-de-una-mujer-en-mercaderes-3353408,El Tiempo,2024-06-17,0,,,,,,
+N0046,C0932,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/liberan-a-los-cuatro-soldados-secuestrados-en-cauca-734842,El Tiempo,2023-01-18,1,Secuestro,Rosas,19622,Sí,,2023-01
+N0047,C1058,https://www.eltiempo.com/colombia/otras-ciudades/triple-asesinato-en-cauca-hallan-cuerpos-en-el-platon-de-una-camioneta-811108,El Tiempo,2023-09-29,0,,,,,,
+N0048,C0810,https://www.eltiempo.com/colombia/otras-ciudades/indigena-fue-secuestrado-y-asesinado-en-el-cauca-682431,El Tiempo,2022-06-23,0,,,,,,
+N0049,C2014,https://www.eltiempo.com/colombia/otras-ciudades/alcaldia-de-timbiqui-se-pronuncia-tras-naufragio-en-el-pacifico-caucano-que-dejo-cuatro-personas-muertas-y-varios-desaparecidos-3520208,El Tiempo,2025-12-28,0,,,,,,
+N0050,C0862,https://www.eltiempo.com/justicia/servicios/inza-cauca-declarado-libre-de-sospecha-de-minas-antipersonales-694048,El Tiempo,2022-08-11,0,,,,,,
+N0051,C1011,https://www.eltiempo.com/colombia/otras-ciudades/rechazan-el-asesinato-de-dos-lideres-en-cauca-790442,El Tiempo,2023-07-27,1,Asesinato selectivo,Santander de Quilichao,19698,Sí,,2023-07
+N0052,C1054,https://www.eltiempo.com/colombia/otras-ciudades/atentado-contra-la-policia-en-suarez-cauca-afecto-escuela-de-francia-marquez-791589,El Tiempo,2023-07-31,1,Acciones bélicas,Suárez,19780,Sí,,2023-07
+N0053,C0801,https://www.eltiempo.com/colombia/otras-ciudades/avalancha-deja-tres-muertos-y-un-desaparecido-en-morales-cauca-674155,El Tiempo,2022-05-21,0,,,,,,
+N0054,C1124,https://www.eltiempo.com/colombia/otras-ciudades/marcha-contra-el-reclutamiento-de-menores-en-caldono-cauca-814094,El Tiempo,2023-10-09,0,,,,,,
+N0055,C0057,https://www.eltiempo.com/justicia/delitos/un-indigena-muerto-dejan-enfrentamientos-con-el-esmad-en-cauca-86480,El Tiempo,2017-05-10,0,,,,,,
+N0056,C1399,https://www.eltiempo.com/colombia/otras-ciudades/cinco-soldados-heridos-dejan-combates-entre-disidentes-de-las-farc-y-el-ejercito-en-cauca-3364477,El Tiempo,2024-07-22,1,Acciones bélicas,Argelia,19050,Sí,,2024-07
+N0057,C0319,https://www.eltiempo.com/colombia/medellin/murio-alias-guacharaco-cabecilla-del-eln-en-el-bajo-cauca-antioqueno-382546,El Tiempo,2019-06-30,0,,,,,,
+N0058,C1865,https://www.eltiempo.com/colombia/otras-ciudades/se-reactivo-la-tension-en-el-norte-del-cauca-un-explosivo-desactivado-y-ataques-armados-de-manera-simultanea-contra-tropas-del-ejercito-3479585,El Tiempo,2025-08-08,1,Acciones bélicas,Buenos Aires,19110,Sí,,2025-08
+N0059,C1421,https://www.eltiempo.com/unidad-investigativa/exclusivo-asi-quedaron-las-camionetas-de-la-avanzada-de-la-vicepresidenta-francia-marquez-despues-de-un-ataque-a-bala-en-el-cauca-3360907,El Tiempo,2024-07-10,1,Daño a bienes civiles,Buenos Aires,19110,Sí,,2024-07
+N0060,C2144,https://www.eltiempo.com/justicia/delitos/policia-detiene-a-mujer-con-44-kilos-de-explosivos-en-un-bus-intermunicipal-con-destino-a-el-bordo-cauca-3540807,El Tiempo,2026-03-17,0,,,,,,
+N0061,C0044,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ataque-en-argelia-cauca-deja-cuatro-lesionados-72950,El Tiempo,2017-03-29,1,"Minas antipersonal, MUSE o AEI",Argelia,19050,Sí,,2017-03
+N0062,C1806,https://www.eltiempo.com/colombia/otras-ciudades/fuertes-confrontaciones-entre-disidencias-de-las-farc-y-tropas-del-ejercito-nacional-en-el-norte-del-cauca-dejaron-al-menos-seis-heridos-3474426,El Tiempo,2025-07-22,1,Acciones bélicas,Suárez,19780,Sí,,2025-07
+N0063,C1903,https://www.eltiempo.com/colombia/otras-ciudades/liberan-a-27-militares-en-el-tambo-cauca-pero-18-siguen-secuestrados-tras-asonada-en-el-marco-de-la-operacion-perseo-ii-3488612,El Tiempo,2025-09-08,1,Secuestro,El Tambo,19256,Sí,,2025-09
+N0064,C0333,https://www.eltiempo.com/colombia/cali/confirman-secuestro-de-cristian-garcia-hermano-del-alcalde-de-corinto-cauca-414490,El Tiempo,2019-09-20,0,,,,,,
+N0065,C0533,https://www.eltiempo.com/colombia/medellin/reportan-masacre-en-zaragoza-bajo-cauca-antioqueno-536492,El Tiempo,2020-09-07,0,,,,,,
+N0066,C2001,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/cada-dia-y-medio-ocurre-un-ataque-con-drones-van-21-muertos-y-261-heridos-cauca-narino-y-antioquia-son-las-regiones-mas-afectadas-3506728,El Tiempo,2025-11-06,0,,,,,,
+N0067,C1489,https://www.eltiempo.com/justicia/delitos/fuerza-publica-denuncia-que-disidencias-estan-envenenando-las-aguas-del-rio-micay-con-la-mineria-ilegal-en-cauca-3395086,El Tiempo,2024-10-30,0,,,,,,
+N0068,C0240,https://www.eltiempo.com/colombia/cali/asesinan-a-comunera-y-a-su-esposo-en-toribio-cauca-298976,El Tiempo,2018-11-29,1,Asesinato selectivo,Toribío,19821,Sí,,2018-11
+N0069,C1614,https://www.eltiempo.com/colombia/cali/cauca-temiamos-por-las-explosiones-pero-nos-quedamos-para-evitar-que-robos-en-las-casas-3428748,El Tiempo,2025-02-20,1,Atentado terrorista,Popayán,19001,Sí,,2025-02
+N0070,C1546,https://www.eltiempo.com/colombia/cali/explosiones-cerca-del-batallon-jose-hilario-lopez-de-popayan-esto-informo-la-tercera-division-del-ejercito-3396366,El Tiempo,2024-11-03,1,Acciones bélicas,Popayán,19001,Sí,,2024-11
+N0071,C1727,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/disidentes-de-las-farc-atacaron-con-drones-a-tropas-del-ejercito-en-cauca-hay-cuatro-heridos-3457027,El Tiempo,2025-05-24,1,Acciones bélicas,Balboa,19075,Sí,,2025-05
+N0072,C1128,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/alerta-por-amenaza-de-disidencias-de-las-farc-en-cauca-a-la-guardia-indigena-830510,El Tiempo,2023-11-29,1,Otro hecho del conflicto,Páez,19517,Sí,,2023-11
+N0073,C1394,https://www.eltiempo.com/colombia/otras-ciudades/ataque-de-disidencias-en-cancha-de-futbol-en-cauca-explosivo-lanzado-con-dron-deja-un-nino-muerto-y-seis-personas-heridas-en-el-plateado-3365176,El Tiempo,2024-07-24,1,Atentado terrorista,Argelia,19050,Sí,,2024-07
+N0074,C0434,https://www.eltiempo.com/colombia/cali/relatos-de-sobrevivientes-a-explosion-de-bus-en-el-cauca-463720,El Tiempo,2020-02-19,0,,,,,,
+N0075,C1034,https://www.eltiempo.com/colombia/otras-ciudades/soldado-asesino-a-su-companero-de-unidad-y-luego-se-quito-la-vida-en-cauca-796430,El Tiempo,2023-08-15,0,,,,,,
+N0076,C1318,https://www.eltiempo.com/colombia/otras-ciudades/ataques-en-cauca-no-cesan-explosiones-y-atentados-dejan-dos-militares-muertos-3340546,El Tiempo,2024-05-06,1,Acciones bélicas,Silvia,19743,Sí,,2024-05
+N0077,C1342,https://www.eltiempo.com/colombia/otras-ciudades/norte-del-cauca-cayo-la-enfermera-de-las-disidencias-de-las-farc-seria-companera-sentimental-de-uno-de-los-cabecillas-de-la-jaime-martinez-3355350,El Tiempo,2024-06-23,0,,,,,,
+N0078,C2000,https://www.eltiempo.com/colombia/cali/quien-era-el-ama-de-casa-asesinada-en-santander-de-quilichao-van-cuatro-mujeres-victimas-de-violencia-en-menos-de-una-semana-en-cauca-3507142,El Tiempo,2025-11-08,0,,,,,,
+N0079,C2421,https://www.eltiempo.com/colombia/otras-ciudades/hallan-el-cuerpo-de-cristina-maria-patino-sandoval-la-odontologa-desaparecida-desde-el-pasado-domingo-13-de-septiembre-en-popayan-esto-se-sabe-3587022,El Tiempo,2026-09-18,0,,,,,,
+N0080,C1457,https://www.eltiempo.com/colombia/otras-ciudades/asesinan-a-educador-huilense-en-paez-cauca-3368685,El Tiempo,2024-08-03,1,Asesinato selectivo,Páez,19517,Sí,,2024-08
+N0081,C1051,https://www.eltiempo.com/colombia/otras-ciudades/exigen-la-pronta-liberacion-de-lider-comunal-secuestrado-en-el-cauca-794718,El Tiempo,2023-08-09,1,Secuestro,No se menciona,,Sí,,2023-08
+N0082,C1993,https://www.eltiempo.com/colombia/cali/conmocion-en-el-sur-del-cauca-por-el-asesinato-de-reconocido-lider-social-las-disidencias-de-carlos-patino-entre-los-sospechosos-del-crimen-3508338,El Tiempo,2025-11-12,1,Asesinato selectivo,Patía,19532,Sí,,2025-11
+N0083,C1270,https://www.eltiempo.com/colombia/otras-ciudades/ataque-armado-en-pleno-velorio-de-soldado-en-cauca-deja-cinco-subversivos-muertos-3347478,El Tiempo,2024-05-29,1,Acciones bélicas,Balboa,19075,Sí,,2024-05
+N0084,C2280,https://www.eltiempo.com/colombia/cali/videos-del-panico-en-el-plateado-cauca-tras-la-violenta-explosion-en-una-casa-una-persona-murio-y-otras-quedaron-con-graves-heridas-tras-detonacion-3554820,El Tiempo,2026-05-11,0,,,,,,
+N0085,C0789,https://www.eltiempo.com/colombia/otras-ciudades/en-video-hombre-se-atribuye-carrobombra-y-aparece-asesinado-en-cauca-667692,El Tiempo,2022-04-25,1,Asesinato selectivo,Argelia,19050,Sí,,2022-04
+N0086,C0135,https://www.eltiempo.com/colombia/cali/tension-por-quema-de-bus-y-enfrentamientos-en-corinto-norte-del-cauca-181460,El Tiempo,2018-02-11,1,Acciones bélicas,Corinto,19212,Sí,,2018-02
+N0087,C1510,https://www.eltiempo.com/politica/gobierno/presidente-gustavo-petro-reacciona-a-despliegue-militar-en-el-plateado-cauca-fortin-de-las-disidencias-esto-dijo-3389715,El Tiempo,2024-10-12,1,Acciones bélicas,Argelia,19050,Sí,,2024-10
+N0088,C2132,https://www.eltiempo.com/colombia/cali/un-policia-murio-en-medio-de-un-enfrentamiento-con-el-ejercito-en-el-cauca-soldados-confundieron-a-uniformados-con-miembros-de-un-grupo-ilegal-3543776,El Tiempo,2026-03-28,0,,,,,,
+N0089,C1675,https://www.eltiempo.com/colombia/otras-ciudades/alcalde-de-argelia-cauca-dice-que-enfrentamientos-entre-civiles-y-fuerza-publica-es-un-drama-humano-3433311,El Tiempo,2025-03-07,1,Secuestro,Argelia,19050,Sí,,2025-03
+N0090,C0496,https://www.eltiempo.com/colombia/cali/nuevo-atentado-deja-a-dos-indigenas-heridos-en-el-norte-del-cauca-504166,El Tiempo,2020-06-07,1,Otro hecho del conflicto,Caloto,19142,Sí,,2020-06
+N0091,C2424,https://www.eltiempo.com/colombia/cali/jornada-violenta-en-popayan-asesinan-a-candidata-al-consejo-de-mujeres-y-lider-indigena-denuncia-persecucion-armada-3586826,El Tiempo,2026-09-17,1,Asesinato selectivo,Popayán,19001,Sí,,2026-09
+N0092,C0094,https://www.eltiempo.com/colombia/otras-ciudades/en-el-cauca-fue-asesinado-excombatiente-de-farc-por-otro-de-ellos-143406,El Tiempo,2017-10-21,0,,,,,,
+N0093,C0369,https://www.eltiempo.com/colombia/cali/asesinan-a-integrante-de-movimiento-juvenil-indigena-en-cauca-420024,El Tiempo,2019-10-07,1,Asesinato selectivo,Jambaló,19364,Sí,,2019-10
+N0094,C1299,https://www.eltiempo.com/colombia/otras-ciudades/con-explosivos-hostigamiento-contra-estacion-de-policia-en-morales-cauca-3344372,El Tiempo,2024-05-20,1,Acciones bélicas,Morales,19473,Sí,,2024-05
+N0095,C2490,https://www.eltiempo.com/colombia/cali/rafagas-de-fusil-desde-la-madrugada-comunidad-de-pedregal-en-inza-vive-horas-de-angustia-por-combates-3591565,El Tiempo,2026-10-06,1,Acciones bélicas,Inzá,19355,Sí,,2026-10
+N0096,C1062,https://www.eltiempo.com/colombia/otras-ciudades/ataque-a-maquinaria-en-cauca-equipos-y-retroexcavadora-fueron-incinerados-810363,El Tiempo,2023-09-27,0,,,,,,
+N0097,C1400,https://www.eltiempo.com/justicia/delitos/procuraduria-rechazo-ataque-contra-hogar-de-bienestar-familiar-en-argelia-cauca-3364249,El Tiempo,2024-07-21,1,Daño a bienes civiles,Argelia,19050,Sí,,2024-07
+N0098,C0252,https://www.eltiempo.com/colombia/cali/enfrentamientos-entre-pelusos-y-disidentes-de-farc-en-norte-de-cauca-319412,El Tiempo,2019-01-26,1,Acciones bélicas,Corinto,19212,Sí,,2019-01
+N0099,C1042,https://www.eltiempo.com/colombia/otras-ciudades/un-uniformado-muerto-tras-ataques-con-cilindros-en-estaciones-de-cauca-795713,El Tiempo,2023-08-13,1,Acciones bélicas,Buenos Aires,19110,Sí,,2023-08
+N0100,C2312,https://www.eltiempo.com/colombia/cali/ataque-armado-contra-alcalde-de-buenos-aires-reaviva-alerta-de-seguridad-en-el-norte-del-cauca-3564969,El Tiempo,2026-06-17,1,Otro hecho del conflicto,Buenos Aires,19110,Sí,,2026-06
+N0101,C0963,https://www.eltiempo.com/colombia/otras-ciudades/menor-de-edad-habria-sido-reclutado-por-grupo-armado-en-el-cauca-750701,El Tiempo,2023-03-16,1,Reclutamiento o utilización de NNA,Morales,19473,Sí,,2023-03
+N0102,C0842,https://www.eltiempo.com/colombia/otras-ciudades/atentado-contra-ermes-pete-representante-a-la-camara-en-el-cauca-686197,El Tiempo,2022-07-10,1,Daño a bienes civiles,Popayán,19001,Sí,,2022-07
+N0103,C1945,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/operacion-militar-en-cauca-neutralizan-a-alias-demetrio-presunto-articulador-financiero-del-eln-3498490,El Tiempo,2025-10-09,1,Acciones bélicas,Totoró,19824,Sí,,2025-10
+N0104,C2194,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/comandante-de-las-ff-mm-confirma-que-hubo-31-atentados-terroristas-en-valle-cauca-y-narino-fue-un-fin-de-semana-de-terror-3551131,El Tiempo,2026-04-27,1,Atentado terrorista,Cajibío,19130,Sí,,2026-04
+N0105,C1742,https://www.eltiempo.com/colombia/otras-ciudades/atentado-en-popayan-hasta-10-millones-de-recompensa-por-informacion-de-autores-de-ataque-con-explosivos-3450573,El Tiempo,2025-05-05,1,Acciones bélicas,Popayán,19001,Sí,,2025-05
+N0106,C1323,https://www.eltiempo.com/colombia/otras-ciudades/asi-se-originaron-combates-en-cauca-dejan-3-soldados-y-3-presuntos-disidentes-muertos-3340002,El Tiempo,2024-05-04,1,Acciones bélicas,Argelia,19050,Sí,,2024-05
+N0107,C0837,https://www.eltiempo.com/colombia/otras-ciudades/preocupacion-en-el-cauca-por-aumento-de-ataques-armados-687680,El Tiempo,2022-07-15,1,Acciones bélicas,Suárez,19780,Sí,,2022-07
+N0108,C0045,https://www.eltiempo.com/colombia/cali/guardia-indigena-fue-asesinado-en-el-norte-del-cauca-70360,El Tiempo,2017-03-22,0,,,,,,
+N0109,C2402,https://www.eltiempo.com/colombia/cali/ataque-con-drones-explosivos-deja-dos-militares-y-un-civil-heridos-en-cajibio-cauca-3578205,El Tiempo,2026-08-13,1,Acciones bélicas,Cajibío,19130,Sí,,2026-08
+N0110,C1226,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/onu-condena-ataque-armado-indiscriminado-contra-poblacion-indigena-en-toribio-cauca-3325374,El Tiempo,2024-03-17,1,Otro hecho del conflicto,Toribío,19821,Sí,,2024-03
+N0111,C0809,https://www.eltiempo.com/colombia/otras-ciudades/indigenas-del-cauca-denuncian-hostigamientos-contra-autoridades-682534,El Tiempo,2022-06-24,1,Otro hecho del conflicto,Buenos Aires,19110,Sí,,2022-06
+N0112,C0458,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/desmovilizacion-de-20-miembros-de-eln-en-el-tambo-cauca-490190,El Tiempo,2020-04-29,0,,,,,,
+N0113,C0464,https://www.eltiempo.com/colombia/cali/coronavirus-en-colombia-lideres-sociales-asesinados-en-cauca-duranta-cuarentena-486514,El Tiempo,2020-04-20,1,Asesinato selectivo,Buenos Aires,19110,Sí,,2020-04
+N0114,C0423,https://www.eltiempo.com/colombia/medellin/ola-de-homicidios-recrudecen-la-violencia-en-el-bajo-cauca-antioqueno-453106,El Tiempo,2020-01-18,0,,,,,,
+N0115,C0465,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/disidencias-hostigan-corinto-en-cauca-486594,El Tiempo,2020-04-20,1,Acciones bélicas,Corinto,19212,Sí,,2020-04
+N0116,C1531,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/exclusivo-guerra-entre-el-eln-y-las-disidencias-de-mordisco-por-control-de-la-coca-en-cauca-se-disparo-hasta-se-ordeno-matar-al-mocho-con-francotirador-3401582,El Tiempo,2024-11-20,0,,,,,,
+N0117,C1592,https://www.eltiempo.com/colombia/otras-ciudades/enfrentamientos-entre-indigenas-y-campesinos-dejo-mas-de-10-heridos-en-caldono-norte-del-cauca-3417585,El Tiempo,2025-01-15,0,,,,,,
+N0118,C0238,https://www.eltiempo.com/colombia/medellin/aumento-de-200-por-ciento-de-homicidios-en-el-bajo-cauca-antioqueno-276062,El Tiempo,2018-10-02,0,,,,,,
+N0119,C1868,https://www.eltiempo.com/colombia/otras-ciudades/hay-preocupacion-en-el-cauca-por-asesinato-de-cuatro-mujeres-en-menos-de-48-horas-una-de-ellas-era-una-reconocida-lideresa-social-del-canon-del-micay-3478592,El Tiempo,2025-08-05,1,Asesinato selectivo,Argelia,19050,Sí,,2025-08
+N0120,C1943,https://www.eltiempo.com/colombia/cali/la-onu-human-rights-rechazo-el-ataque-con-explosivo-que-causo-danos-al-hospital-nina-maria-y-puso-en-peligro-a-los-enfermos-y-a-mision-medica-en-cauca-3498961,El Tiempo,2025-10-11,1,Atentado terrorista,Caloto,19142,Sí,,2025-10
+N0121,C2097,https://www.eltiempo.com/colombia/otras-ciudades/primera-masacre-del-ano-en-colombia-una-mujer-fue-asesinada-y-otras-dos-murieron-tras-ataque-en-medio-de-su-funeral-en-santander-de-quilichao-cauca-3522068,El Tiempo,2026-01-05,1,Asesinato selectivo,Santander de Quilichao,19698,Sí,,2026-01
+N0122,C0621,https://www.eltiempo.com/colombia/otras-ciudades/masacre-en-cauca-asesinan-a-cinco-personas-en-argelia-574459,El Tiempo,2021-03-18,0,,,,,,
+N0123,C1135,https://www.eltiempo.com/colombia/otras-ciudades/cauca-asesinan-a-otro-lider-comunitario-crimen-ocurrio-en-miranda-826141,El Tiempo,2023-11-15,1,Asesinato selectivo,Miranda,19455,Sí,,2023-11
+N0124,C0663,https://www.eltiempo.com/colombia/otras-ciudades/cauca-asesinaron-a-excombatiente-de-las-farc-606358,El Tiempo,2021-07-28,1,Asesinato selectivo,Buenos Aires,19110,Sí,,2021-07
+N0125,C1809,https://www.eltiempo.com/colombia/otras-ciudades/reportan-primer-ataque-terrorista-el-20-de-julio-por-parte-de-las-disidencias-ivan-mordisco-en-cauca-varias-viviendas-y-un-cai-danado-3473658,El Tiempo,2025-07-20,1,Acciones bélicas,Toribío,19821,Sí,,2025-07
+N0126,C2493,https://www.eltiempo.com/colombia/cali/tres-personas-fueron-asesinadas-en-ataque-armado-dentro-de-un-establecimiento-en-santander-de-quilichao-norte-del-cauca-3591288,El Tiempo,2026-10-05,0,,,,,,
+N0127,C1668,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/secuestro-de-uniformados-en-el-cauca-se-dio-por-enganos-de-grupos-armados-ilegales-a-campesinos-mininterior-3434243,El Tiempo,2025-03-11,0,,,,,,
+N0128,C0219,https://www.eltiempo.com/justicia/delitos/repudio-por-asesinato-de-dos-comunicadores-en-cauca-y-valle-251780,El Tiempo,2018-08-03,0,,,,,,
+N0129,C0174,https://www.eltiempo.com/colombia/cali/atentado-contra-infraestructura-electrica-en-corinto-212776,El Tiempo,2018-05-03,0,,,,,,
+N0130,C2012,https://www.eltiempo.com/colombia/otras-ciudades/hipotesis-del-naufragio-en-timbiqui-el-siniestro-dejo-cuatro-personas-muertas-y-otras-dos-desaparecidas-en-aguas-del-cauca-3520406,El Tiempo,2025-12-29,0,,,,,,
+N0131,C0603,https://www.eltiempo.com/colombia/cali/alarma-por-hallazgo-de-hombres-asesinados-en-una-carretera-en-cauca-564648,El Tiempo,2021-02-04,1,Asesinato selectivo,Argelia,19050,Sí,,2021-02
+N0132,C2212,https://www.eltiempo.com/colombia/otras-ciudades/habla-sobreviviente-del-atentado-con-explosivos-que-impacto-una-buseta-en-cajibio-cauca-y-dejo-14-muertos-me-boto-unos-20-metros-3550950,El Tiempo,2026-04-26,1,Atentado terrorista,Cajibío,19130,Sí,,2026-04
+N0133,C0977,https://www.eltiempo.com/colombia/otras-ciudades/toribio-autoridades-indigenas-aseguran-que-militares-no-estan-secuestrados-758547,El Tiempo,2023-04-12,0,,,,,,
+N0134,C1469,https://www.eltiempo.com/colombia/otras-ciudades/atencion-liberan-a-concejal-de-argelia-cauca-que-estaba-secuestrada-3383300,El Tiempo,2024-09-21,1,Secuestro,Argelia,19050,Sí,,2024-09
+N0135,C0565,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/disidencias-de-farc-ejercito-dice-que-grupos-usan-asonadas-para-no-enfrentarlos-situacion-en-cauca-557321,El Tiempo,2020-12-27,0,,,,,,
+N0136,C1350,https://www.eltiempo.com/colombia/otras-ciudades/cauca-una-mujer-y-una-nina-de-2-anos-heridas-por-ataque-con-drones-una-sobreviviente-murio-tras-ofensiva-en-mayo-3353613,El Tiempo,2024-06-18,1,Atentado terrorista,Argelia,19050,Sí,,2024-06
+N0137,C1547,https://www.eltiempo.com/colombia/otras-ciudades/amenazas-de-disidentes-a-artistas-por-evento-del-gobierno-en-el-plateado-cauca-una-de-las-cantantes-ya-cancelo-3396386,El Tiempo,2024-11-03,1,Otro hecho del conflicto,Argelia,19050,Sí,,2024-11
+N0138,C1992,https://www.eltiempo.com/colombia/otras-ciudades/fuertes-combates-entre-el-ejercito-y-disidencias-de-ivan-mordisco-en-patia-cauca-autoridades-mantienen-maniobra-ofensiva-3508501,El Tiempo,2025-11-12,1,Acciones bélicas,Patía,19532,Sí,,2025-11
+N0139,C2283,https://www.eltiempo.com/colombia/cali/las-21-vidas-que-un-explosivo-arrebato-en-la-via-panamericana-en-cajibio-docena-de-victimas-vivian-en-un-pueblo-del-cauca-azotado-por-otras-masacres-3552633,El Tiempo,2026-05-02,0,,,,,,
+N0140,C0841,https://www.eltiempo.com/colombia/otras-ciudades/cauca-alerta-por-masacre-atentado-a-representante-de-camara-y-violencia-686259,El Tiempo,2022-07-11,0,,,,,,
+N0141,C0283,https://www.eltiempo.com/colombia/otras-ciudades/jhon-jader-cayapu-lider-indigena-asesinado-en-corinto-cauca-350654,El Tiempo,2019-04-17,1,Asesinato selectivo,Corinto,19212,Sí,,2019-04
+N0142,C2302,https://www.eltiempo.com/colombia/cali/falsos-policias-secuestraron-a-un-firmante-de-paz-y-a-sus-dos-hijos-y-despues-fueron-liberados-les-robaron-la-camioneta-de-la-unp-en-cauca-3566497,El Tiempo,2026-06-23,1,Secuestro,Santander de Quilichao,19698,Sí,,2026-06
+N0143,C1714,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ejercito-reporta-el-secuestro-de-un-soldado-profesional-en-santander-de-quilichao-cauca-3442606,El Tiempo,2025-04-07,1,Secuestro,Santander de Quilichao,19698,Sí,,2025-04
+N0144,C2461,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ataque-con-explosivos-lanzados-desde-un-dron-contra-una-embarcacion-de-la-armada-deja-un-militar-muerto-y-cuatro-heridos-en-cauca-3595875,El Tiempo,2026-10-23,1,Acciones bélicas,Guapí,19318,Sí,,2026-10
+N0145,C2190,https://www.eltiempo.com/colombia/cali/testigos-relatan-el-horror-tras-atentado-en-el-cauca-que-deja-al-menos-20-muertos-3551146,El Tiempo,2026-04-27,1,Atentado terrorista,Cajibío,19130,Sí,,2026-04
+N0146,C1746,https://www.eltiempo.com/colombia/otras-ciudades/reportan-explosion-de-motobomba-y-hostigamientos-contra-la-estacion-de-policia-de-caloto-cauca-3450335,El Tiempo,2025-05-03,1,Acciones bélicas,Caloto,19142,Sí,,2025-05
+N0147,C1230,https://www.eltiempo.com/colombia/otras-ciudades/denuncian-reclutamiento-forzado-de-menor-en-el-norte-del-cauca-3322410,El Tiempo,2024-03-07,1,Reclutamiento o utilización de NNA,Santander de Quilichao,19698,Sí,,2024-03
+N0148,C0097,https://www.eltiempo.com/justicia/investigacion/disidencias-de-eln-y-farc-estarian-detras-de-asesinato-de-policias-en-cauca-137096,El Tiempo,2017-10-03,0,,,,,,
+N0149,C0706,https://www.eltiempo.com/colombia/otras-ciudades/juliana-giraldo-carcel-a-soldado-en-el-caso-del-homicidio-en-miranda-norte-del-cauca-615302,El Tiempo,2021-09-03,0,,,,,,
+N0150,C1176,https://www.eltiempo.com/colombia/otras-ciudades/extranjero-secuestrado-en-santander-de-quilichao-fue-rescatado-por-la-policia-848461,El Tiempo,2024-01-25,1,Secuestro,Santander de Quilichao,19698,Sí,,2024-01
+N0151,C1126,https://www.eltiempo.com/colombia/otras-ciudades/cauca-hallan-asesinado-a-indigena-de-caldono-que-estaba-desaparecido-831070,El Tiempo,2023-11-30,1,Asesinato selectivo,Caldono,19137,Sí,,2023-11
+N0152,C0950,https://www.eltiempo.com/colombia/otras-ciudades/ataque-contra-la-policia-en-corinto-comunidad-detonaciones-y-disparos-741006,El Tiempo,2023-02-10,1,Acciones bélicas,Corinto,19212,Sí,,2023-02
+N0153,C0638,https://www.eltiempo.com/colombia/cali/asesinaron-a-dos-jovenes-en-una-fiesta-en-el-norte-del-cauca-580307,El Tiempo,2021-04-12,0,,,,,,
+N0154,C0612,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/reportan-desplazamiento-masivo-en-argelia-cauca-576747,El Tiempo,2021-03-28,1,Otro hecho del conflicto,Argelia,19050,Sí,,2021-03
+N0155,C0867,https://www.eltiempo.com/colombia/otras-ciudades/asesinan-a-una-mujer-en-embarazo-en-el-norte-del-cauca-692092,El Tiempo,2022-08-03,0,,,,,,
+N0156,C2329,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ataque-con-drones-dejo-dos-ninos-de-cinco-y-siete-anos-gravemente-heridos-en-suarez-cauca-esto-se-sabe-de-los-combates-3561371,El Tiempo,2026-06-02,1,Acciones bélicas,Suárez,19780,Sí,,2026-06
+N0157,C1810,https://www.eltiempo.com/colombia/cali/difunden-video-de-contratistas-de-la-gobernacion-de-cauca-secuestrados-esto-fue-lo-que-dijo-una-de-las-funcionarias-3473546,El Tiempo,2025-07-19,0,,,,,,
+N0158,C2484,https://www.eltiempo.com/colombia/otras-ciudades/video-del-momento-del-atentado-con-explosivos-contra-la-policia-en-popayan-cauca-en-el-ataque-terminaron-heridos-dos-agentes-y-tres-civiles-3592096,El Tiempo,2026-10-07,1,Atentado terrorista,Popayán,19001,Sí,,2026-10
+N0159,C0545,https://www.eltiempo.com/colombia/cali/cauca-dos-hombres-son-sindicados-de-masacre-de-seis-personas-543739,El Tiempo,2020-10-17,0,,,,,,
+N0160,C2459,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ministerio-de-defensa-rechazo-ataque-con-dron-de-las-disidencias-de-las-farc-en-guapi-cauca-que-dejo-un-infante-de-marina-muerto-y-cuatro-heridos-3596127,El Tiempo,2026-10-24,1,Acciones bélicas,Guapí,19318,Sí,,2026-10
+N0161,C2396,https://www.eltiempo.com/colombia/cali/hostigamiento-contra-base-militar-en-inza-cauca-las-clases-fueron-suspendidas-3579664,El Tiempo,2026-08-20,1,Acciones bélicas,Inzá,19355,Sí,,2026-08
+N0162,C2232,https://www.eltiempo.com/colombia/cali/nueva-masacre-en-el-norte-del-cauca-hombres-armados-dispararon-contra-las-victimas-cuando-departian-en-una-vereda-del-municipio-de-guachene-3549611,El Tiempo,2026-04-21,1,Asesinato selectivo,Guachené,19300,Sí,,2026-04
+N0163,C1958,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/reservistas-y-veteranos-condenan-asesinato-de-coronel-en-popayan-y-alertan-por-riesgos-a-la-seguridad-nacional-3512926,El Tiempo,2025-11-29,0,,,,,,
+N0164,C0212,https://www.eltiempo.com/colombia/otras-ciudades/atentado-con-explosivos-en-cauca-257676,El Tiempo,2018-08-19,1,Atentado terrorista,Corinto,19212,Sí,,2018-08
+N0165,C0835,https://www.eltiempo.com/bogota/amenaza-de-deslizamiento-de-tierra-en-mirador-de-corinto-soacha-688009,El Tiempo,2022-07-17,0,,,,,,
+N0166,C1526,https://www.eltiempo.com/colombia/otras-ciudades/alerta-fuertes-combates-en-limites-entre-cauca-y-valle-habrian-dejado-un-disidente-muerto-3402613,El Tiempo,2024-11-24,1,Acciones bélicas,Buenos Aires,19110,Sí,,2024-11
+N0167,C0179,https://www.eltiempo.com/colombia/cali/dos-explosiones-afectan-a-tres-indigenas-de-un-resguardo-en-cauca-231254,El Tiempo,2018-06-15,1,"Minas antipersonal, MUSE o AEI",Caloto,19142,Sí,,2018-06
+N0168,C1858,https://www.eltiempo.com/colombia/cali/un-campesino-murio-y-una-joven-quedo-herida-en-medio-de-enfrentamientos-entre-disidentes-de-las-farc-y-el-eln-en-zona-rural-en-norte-del-cauca-3481436,El Tiempo,2025-08-14,1,Acciones bélicas,Caldono,19137,Sí,,2025-08
+N0169,C2263,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/que-las-mismas-comunidades-apliquen-la-sensatez-y-la-sabiduria-ancestral-mindefensa-por-enfrentamientos-de-indigenas-misak-y-nasa-en-cauca-3557374,El Tiempo,2026-05-21,0,,,,,,
+N0170,C2045,https://www.eltiempo.com/colombia/cali/doble-homicidio-en-puerto-tejada-enluta-a-una-familia-y-aumenta-la-preocupacion-por-la-seguridad-durante-la-temporada-navidena-3517019,El Tiempo,2025-12-15,0,,,,,,
+N0171,C1577,https://www.eltiempo.com/colombia/otras-ciudades/disidencias-atacaron-a-las-fuerzas-militares-en-el-plateado-argelia-cauca-3422530,El Tiempo,2025-01-30,1,Acciones bélicas,Argelia,19050,Sí,,2025-01
+N0172,C1971,https://www.eltiempo.com/colombia/cali/hostigamientos-en-morales-cauca-presuntos-integrantes-de-la-jaime-martinez-atacaron-con-drones-y-armas-de-largo-alcance-a-las-autoridades-3510830,El Tiempo,2025-11-22,1,Acciones bélicas,Morales,19473,Sí,,2025-11
+N0173,C0480,https://www.eltiempo.com/colombia/cali/alerta-en-el-cauca-por-el-asesinato-de-dos-excombatientes-497342,El Tiempo,2020-05-20,1,Asesinato selectivo,Argelia,19050,Sí,,2020-05
+N0174,C0195,https://www.eltiempo.com/colombia/cali/detenido-indigena-que-amenazo-con-machete-a-soldado-en-cauca-242404,El Tiempo,2018-07-11,0,,,,,,
+N0175,C1085,https://www.eltiempo.com/colombia/otras-ciudades/reportan-desaparicion-de-joven-lider-en-corinto-cauca-807215,El Tiempo,2023-09-18,1,Desaparición forzada,Corinto,19212,No,2023-08,2023-08
+N0176,C1211,https://www.eltiempo.com/colombia/otras-ciudades/toribio-en-el-norte-del-cauca-en-la-encrucijada-por-las-disidencias-de-las-farc-3327548,El Tiempo,2024-03-23,0,,,,,,
+N0177,C2383,https://www.eltiempo.com/colombia/cali/reportaron-dos-ataques-con-drones-en-menos-de-24-horas-en-el-norte-del-cauca-el-primero-en-suarez-y-el-segundo-en-caloto-cerca-del-hospital-3582179,El Tiempo,2026-08-30,1,Acciones bélicas,Suárez,19780,Sí,,2026-08
+N0178,C0421,https://www.eltiempo.com/colombia/cali/un-herido-dejan-combates-en-corinto-cauca-454976,El Tiempo,2020-01-24,1,Acciones bélicas,Corinto,19212,Sí,,2020-01
+N0179,C0953,https://www.eltiempo.com/colombia/otras-ciudades/voraz-incendio-amenaza-a-comunidades-indigenas-en-cauca-739388,El Tiempo,2023-02-04,0,,,,,,
+N0180,C1424,https://www.eltiempo.com/justicia/delitos/cayo-el-mayor-reclutador-a-la-fuerza-de-menores-de-edad-para-las-disidencias-dagoberto-ramos-que-delinque-en-cauca-3360058,El Tiempo,2024-07-08,0,,,,,,
+N0181,C1092,https://www.eltiempo.com/colombia/otras-ciudades/ataque-armado-en-el-norte-del-cauca-deja-dos-policias-heridos-806379,El Tiempo,2023-09-15,1,Acciones bélicas,Buenos Aires,19110,Sí,,2023-09
+N0182,C1286,https://www.eltiempo.com/colombia/santander/el-era-el-patrullero-jaime-calderon-quien-murio-en-cauca-por-atentado-de-las-farc-3344588,El Tiempo,2024-05-20,1,Acciones bélicas,Morales,19473,Sí,,2024-05
+N0183,C2160,https://www.eltiempo.com/colombia/cali/asi-el-ejercito-frustro-un-ataque-terrorista-del-eln-en-el-oriente-del-cauca-se-hallaron-artefactos-explosivos-en-la-zona-lo-que-se-sabe-del-caso-3536597,El Tiempo,2026-03-02,0,,,,,,
+N0184,C2277,https://www.eltiempo.com/colombia/cali/del-tatuco-a-los-drones-con-explosivos-la-evolucion-tecnologica-que-marca-una-nueva-era-de-ataques-terroristas-de-las-disidencias-en-cauca-y-valle-3555630,El Tiempo,2026-05-14,0,,,,,,
+N0185,C2061,https://www.eltiempo.com/justicia/jep-colombia/las-ordenes-de-pablo-catatumbo-en-asesinatos-selectivos-de-comunidades-indigenas-en-el-norte-del-cauca-y-sur-del-valle-que-destapo-audiencia-de-la-jep-3514025,El Tiempo,2025-12-03,0,,,,,,
+N0186,C1411,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ff-mm-reporta-nuevo-ataque-con-dron-a-las-unidades-de-la-brigada-29-en-cauca-3361888,El Tiempo,2024-07-13,1,Acciones bélicas,Cajibío,19130,Sí,,2024-07
+N0187,C0680,https://www.eltiempo.com/colombia/otras-ciudades/cauca-asesinan-a-estudiante-que-habia-perdido-ojo-en-protestas-612679,El Tiempo,2021-08-24,1,Asesinato selectivo,Popayán,19001,Sí,,2021-08
+N0188,C1361,https://www.eltiempo.com/colombia/otras-ciudades/denuncian-hostigamiento-contra-estacion-de-policia-en-cajibio-en-cauca-gobernador-rechazo-los-ataques-3351688,El Tiempo,2024-06-12,1,Acciones bélicas,Cajibío,19130,Sí,,2024-06
+N0189,C0213,https://www.eltiempo.com/colombia/cali/conmocion-en-resguardo-indigena-de-cauca-por-asesinato-de-comunero-257478,El Tiempo,2018-08-18,0,,,,,,
+N0190,C1973,https://www.eltiempo.com/colombia/otras-ciudades/revelan-nuevos-detalles-del-secuestro-de-miguel-ayala-hijo-del-cantante-giovanny-ayala-en-el-cauca-el-conductor-conto-que-se-lo-habian-llevado-3510095,El Tiempo,2025-11-19,0,,,,,,
+N0191,C0917,https://www.eltiempo.com/justicia/delitos/se-entrego-menor-que-habria-participado-en-masacre-de-soldados-en-cauca-725767,El Tiempo,2022-12-14,0,,,,,,
+N0192,C0481,https://www.eltiempo.com/colombia/otras-ciudades/asesinan-a-desmovilizado-del-eln-en-popayan-496738,El Tiempo,2020-05-18,1,Asesinato selectivo,Morales,19473,Sí,,2020-05
+N0193,C0415,https://www.eltiempo.com/colombia/cali/asesinaron-a-excombatiente-de-las-farc-en-el-cauca-440180,El Tiempo,2019-12-04,1,Asesinato selectivo,Buenos Aires,19110,Sí,,2019-12
+N0194,C0297,https://www.eltiempo.com/colombia/cali/hostigamiento-contra-estacion-de-policia-en-toribio-no-dejo-victimas-357462,El Tiempo,2019-05-05,1,Acciones bélicas,Toribío,19821,Sí,,2019-05
+N0195,C0696,https://www.eltiempo.com/colombia/otras-ciudades/violencia-cauca-comunero-indigena-fue-asesinado-en-caloto-cauca-619729,El Tiempo,2021-09-21,0,,,,,,
+N0196,C0169,https://www.eltiempo.com/colombia/cali/buscan-a-ingeniero-secuestrado-en-el-cauca-214766,El Tiempo,2018-05-08,0,,,,,,
+N0197,C2090,https://www.eltiempo.com/colombia/cali/tragedia-en-el-cauca-hombres-armados-asesinaron-a-un-padre-y-a-su-hijo-un-nino-de-11-anos-lo-que-se-sabe-sobre-lo-ocurrido-en-bolivar-3524043,El Tiempo,2026-01-14,0,,,,,,
+N0198,C1981,https://www.eltiempo.com/colombia/otras-ciudades/soldado-victor-hugo-yepes-garcia-fue-secuestrado-durante-combates-con-el-gao-r-carlos-patino-en-el-cauca-donde-cinco-militares-terminaron-heridos-3509353,El Tiempo,2025-11-16,1,Secuestro,Balboa,19075,Sí,,2025-11
+N0199,C1147,https://www.eltiempo.com/colombia/otras-ciudades/violencia-en-el-cauca-asesinato-del-alcalde-de-guachene-y-lideres-sociales-838721,El Tiempo,2023-12-25,0,,,,,,
+N0200,C1103,https://www.eltiempo.com/colombia/otras-ciudades/hostigamientos-en-cauca-continuaran-las-operaciones-de-control-803047,El Tiempo,2023-09-05,1,Acciones bélicas,Corinto,19212,Sí,,2023-09
+N0201,C1819,https://www.eltiempo.com/colombia/cali/conmocion-en-una-vereda-de-silvia-cauca-dos-firmantes-de-paz-fueron-asesinados-cuando-estaban-en-sus-casas-eran-parte-de-proceso-de-reincorporacion-3472109,El Tiempo,2025-07-15,1,Asesinato selectivo,Silvia,19743,Sí,,2025-07
+N0202,C1099,https://www.eltiempo.com/politica/gobierno/banco-agrario-laura-sarabia-advierte-que-ataque-en-jambalo-afecta-pago-renta-ciudadana-804449,El Tiempo,2023-09-10,1,Daño a bienes civiles,Jambaló,19364,Sí,,2023-09
+N0203,C1291,https://www.eltiempo.com/colombia/cali/asi-fue-el-sepelio-del-menor-asesinado-por-explosivos-cuando-se-movilizaba-por-miranda-cauca-3344615,El Tiempo,2024-05-20,0,,,,,,
+N0204,C1048,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/ataque-en-morales-cauca-anuncian-recompensa-por-disidencias-795609,El Tiempo,2023-08-12,1,Acciones bélicas,Morales,19473,Sí,,2023-08
+N0205,C2085,https://www.eltiempo.com/colombia/cali/quien-era-miyer-solano-ortega-el-lider-campesino-que-fue-asesinado-por-hombres-armados-en-zona-de-argelia-en-el-sur-del-cauca-3524754,El Tiempo,2026-01-16,1,Asesinato selectivo,Argelia,19050,Sí,,2026-01
+N0206,C0322,https://www.eltiempo.com/colombia/cali/ataque-a-bus-con-indigenas-en-cauca-405030,El Tiempo,2019-08-26,0,,,,,,
+N0207,C2443,https://www.eltiempo.com/justicia/paz-y-derechos-humanos/asesinato-de-los-lideres-sociales-maria-ovidia-palechor-y-james-flor-estremece-al-cauca-detalles-del-crimen-3582651,El Tiempo,2026-09-01,1,Asesinato selectivo,Cajibío,19130,No,2026-08,2026-08
+N0208,C1045,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/denuncian-secuestro-de-soldado-juan-david-estrada-suarez-en-cauca-795681,El Tiempo,2023-08-12,1,Secuestro,No se menciona,,Sí,,2023-08
+N0209,C0211,https://www.eltiempo.com/colombia/cali/en-parqueadero-de-motos-nueva-explosion-en-el-cauca-257746,El Tiempo,2018-08-20,1,Atentado terrorista,Corinto,19212,Sí,,2018-08
+N0210,C1152,https://www.eltiempo.com/colombia/otras-ciudades/elmer-abonia-rodriguez-los-mensajes-de-rechazo-por-homicidio-de-alcalde-de-guachene-838367,El Tiempo,2023-12-23,0,,,,,,
+N0211,C2409,https://www.eltiempo.com/justicia/delitos/enviaron-a-la-carcel-a-tres-hombres-senalados-de-pertenecer-al-eln-y-participar-de-extorsiones-en-el-bajo-cauca-antioqueno-3589817,El Tiempo,2026-09-29,0,,,,,,
+N0212,C0388,https://www.eltiempo.com/colombia/otras-ciudades/medidas-de-indigenas-en-cauca-tras-muertes-y-amenazas-431940,El Tiempo,2019-11-08,0,,,,,,
+N0213,C0916,https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-granada-deja-un-policia-muerto-y-dos-heridos-en-el-bordo-cauca-726196,El Tiempo,2022-12-15,1,Acciones bélicas,Patía,19532,Sí,,2022-12
+N0214,C2175,https://www.eltiempo.com/colombia/otras-ciudades/reportan-vehiculo-incinerado-en-via-panamericana-en-santander-de-quilichao-policia-investiga-si-se-trata-de-nuevo-ataque-en-el-cauca-con-explosivos-3551705,El Tiempo,2026-04-28,0,,,,,,
+N0215,C0870,https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/disidencias-en-cauca-incautan-explosivos-para-atentar-contra-autoridades-704431,El Tiempo,2022-09-22,0,,,,,,
+N0216,C3394,https://proclamadelpacifico.com/liberan-soldado-secuestrado-por-farc-ep/,Proclama,2023-09-26,1,Secuestro,Toribío,19821,Sí,,2023-09
+N0217,C3558,https://proclamadelpacifico.com/ejercito-libera-a-secuestrado-y-frustra-cobro-de-rescate/,Proclama,2025-07-18,0,,,,,,
+N0218,C3750,https://proclamadelpacifico.com/masacre-en-mocoa-deja-cinco-jovenes-sin-vida/,Proclama,2026-04-22,0,,,,,,
+N0219,C2793,https://proclamadelpacifico.com/mas-explosiones-ocurren-en-el-norte-del-cauca/,Proclama,2018-08-07,1,Atentado terrorista,Corinto,19212,Sí,,2018-08
+N0220,C2732,https://proclamadelpacifico.com/asesinaron-a-lider-comunitario-en-lopez-de-micay/,Proclama,2018-01-30,1,Asesinato selectivo,López de Micay,19418,Sí,,2018-01
+N0221,C2976,https://proclamadelpacifico.com/lo-asesinaron-por-robarle-la-moto/,Proclama,2020-08-29,0,,,,,,
+N0222,C2735,https://proclamadelpacifico.com/villa-rica-conmemoro-aniversario-del-atentado-terrorista/,Proclama,2018-02-02,0,,,,,,
+N0223,C2772,https://proclamadelpacifico.com/don-roberto-silva-secuestrado/,Proclama,2018-06-20,0,,,,,,
+N0224,C2910,https://proclamadelpacifico.com/en-guapi-fue-asesinado-primer-excombatiente-del-2020/,Proclama,2020-01-02,1,Asesinato selectivo,Guapí,19318,Sí,,2020-01
+N0225,C3201,https://proclamadelpacifico.com/millones-de-ninos-amenazados-por-cambio-climatico/,Proclama,2021-08-23,0,,,,,,
+N0226,C2865,https://proclamadelpacifico.com/amenazan-a-contratistas-de-ceo/,Proclama,2019-07-11,1,Secuestro,Patía,19532,No,2019-06,2019-06
+N0227,C2826,https://proclamadelpacifico.com/el-narcotrafico-la-mayor-amenaza-que-tiene-la-paz/,Proclama,2018-07-27,0,,,,,,
+N0228,C3743,https://proclamadelpacifico.com/recompensa-de-50-millones-por-responsables-de-masacre-en-la-meseta/,Proclama,2026-04-10,1,Masacre,Popayán,19001,Sí,,2026-04
+N0229,C3389,https://proclamadelpacifico.com/un-herido-deja-combates-entre-guerrilla-y-ejercito-en-jamundi/,Proclama,2023-09-10,0,,,,,,
+N0230,C3131,https://proclamadelpacifico.com/del-machete-a-los-drones/,Proclama,2021-03-16,0,,,,,,
+N0231,C2992,https://proclamadelpacifico.com/seis-heridos-por-ataque-terrorista-en-catatumbo/,Proclama,2019-08-29,0,,,,,,
+N0232,C2705,https://proclamadelpacifico.com/a-la-carcel-presuntos-secuestradores/,Proclama,2017-10-21,0,,,,,,
+N0233,C2544,https://proclamadelpacifico.com/asesinado-sicarios-moto-la-via-panamericana/,Proclama,2016-04-28,0,,,,,,
+N0234,C3231,https://proclamadelpacifico.com/no-cesan-amenazas-contra-lideres-sociales-del-suroccidente-del-pais/,Proclama,2021-10-26,0,,,,,,
+N0235,C2571,https://proclamadelpacifico.com/tres-policias-heridos-corinto-enfrentamiento-indigenas/,Proclama,2016-07-11,0,,,,,,
+N0236,C3108,https://proclamadelpacifico.com/barrio-calixto-amenaza-con-separarse-de-neiva/,Proclama,2021-01-31,0,,,,,,
+N0237,C3321,https://proclamadelpacifico.com/asesinado-otro-periodista-en-narino/,Proclama,2022-11-29,0,,,,,,
+N0238,C3144,https://proclamadelpacifico.com/alerta-por-secuestro-expres-en-el-norte-del-cauca/,Proclama,2021-04-14,1,Secuestro,Santander de Quilichao,19698,Sí,,2021-04
+N0239,C3009,https://proclamadelpacifico.com/ante-juez-supuesto-homicida-de-bombero-en-el-cauca/,Proclama,2019-02-06,0,,,,,,
+N0240,C3313,https://proclamadelpacifico.com/anuncian-regreso-del-asesinato-como-herramienta-politica/,Proclama,2022-10-21,0,,,,,,
+N0241,C2546,https://proclamadelpacifico.com/mensaje-whatsapp-se-salvo-una-ingeniera-secuestrada/,Proclama,2016-05-01,0,,,,,,
+N0242,C3817,https://proclamadelpacifico.com/gobernacion-del-cauca-rechaza-secuestros-y-ofrece-recompensa-de-hasta-100-millones/,Proclama,2026-10-02,0,,,,,,
+N0243,C3640,https://proclamadelpacifico.com/explosion-de-carrobomba-deja-una-mujer-herida-en-el-tambo/,Proclama,2025-10-09,1,Acciones bélicas,El Tambo,19256,Sí,,2025-10
+N0244,C2860,https://proclamadelpacifico.com/asesinado-otro-excombatiente-farc-en-caloto/,Proclama,2019-06-17,1,Asesinato selectivo,Caloto,19142,Sí,,2019-06
+N0245,C2885,https://proclamadelpacifico.com/otro-ataque-a-la-libertad-de-expresion-en-el-cauca/,Proclama,2019-10-02,0,,,,,,
+N0246,C2980,https://proclamadelpacifico.com/del-policia-de-la-cuadra-al-asesino/,Proclama,2020-09-14,0,,,,,,
+N0247,C3634,https://proclamadelpacifico.com/el-proyecto-asesino/,Proclama,2025-09-23,0,,,,,,
+N0248,C3517,https://proclamadelpacifico.com/nuevo-ataque-en-guachene-agrava-crisis-de-seguridad-rural/,Proclama,2025-05-27,0,,,,,,
+N0249,C2728,https://proclamadelpacifico.com/marcha-en-corinto-por-desaparicion-de-dos-ninas/,Proclama,2018-01-26,0,,,,,,
+N0250,C3038,https://proclamadelpacifico.com/comunidad-yanacona-rioblanco-condena-nuevas-amenazas/,Proclama,2017-04-02,1,Otro hecho del conflicto,Sotará,19760,No,2017-03,2017-03
+N0251,C3340,https://proclamadelpacifico.com/asesinaron-a-representante-indigena-marcos-lopez-en-narino/,Proclama,2023-02-11,0,,,,,,
+N0252,C2527,https://proclamadelpacifico.com/asesinados-tres-ciudadanos-corinto/,Proclama,2016-03-27,0,,,,,,
+N0253,C3613,https://proclamadelpacifico.com/cali-anuncia-plan-de-apoyo-y-recuperacion-tras-atentado/,Proclama,2025-08-27,0,,,,,,
+N0254,C3287,https://proclamadelpacifico.com/amenazan-de-muerte-a-funcionarios-de-merquilichao/,Proclama,2022-05-11,1,Otro hecho del conflicto,Santander de Quilichao,19698,Sí,,2022-05
+N0255,C3033,https://proclamadelpacifico.com/al-ataque-alcaldes-gobernadores/,Proclama,2016-05-05,0,,,,,,
+N0256,C2573,https://proclamadelpacifico.com/alarma-norte-del-cauca-nuevas-amenazas-dirigentes-indigenas/,Proclama,2016-07-22,1,Otro hecho del conflicto,Toribío,19821,Sí,,2016-07
+N0257,C3390,https://proclamadelpacifico.com/un-muerto-y-siete-heridos-tras-ataques-armados-en-el-cauca/,Proclama,2023-09-13,1,Acciones bélicas,Santander de Quilichao,19698,Sí,,2023-09
+N0258,C2807,https://proclamadelpacifico.com/tres-motos-bomba-y-35-asesinatos-es-el-balance-en-corinto/,Proclama,2018-10-18,0,,,,,,
+N0259,C3697,https://proclamadelpacifico.com/las-amenazas-de-trump-como-arma-electoral-en-colombia/,Proclama,2026-01-05,0,,,,,,
+N0260,C3055,https://proclamadelpacifico.com/farc-eln-hablaran-paz-quito/,Proclama,2017-10-21,0,,,,,,
+N0261,C3537,https://proclamadelpacifico.com/alcalde-de-cartago-habia-desistido-de-esquema-de-seguridad-previo-al-atentado-en-su-contra/,Proclama,2025-06-16,0,,,,,,
+N0262,C3222,https://proclamadelpacifico.com/repudian-ataques-a-la-alcaldia-municipal-de-puerto-tejada/,Proclama,2021-10-04,0,,,,,,
+N0263,C3757,https://proclamadelpacifico.com/tristeza-hasta-el-momento-veinte-muertos-deja-atentado-en-cajibio/,Proclama,2026-04-26,1,Atentado terrorista,Cajibío,19130,Sí,,2026-04
+N0264,C2558,https://proclamadelpacifico.com/eln-tendria-poder-periodistas-catatumbo/,Proclama,2016-05-24,0,,,,,,
+N0265,C3637,https://proclamadelpacifico.com/atentado-en-saravena-contra-exconcejal-del-centro-democratico/,Proclama,2025-09-30,0,,,,,,
+N0266,C2798,https://proclamadelpacifico.com/en-miranda-reciben-al-presidente-duque-con-otro-secuestro/,Proclama,2018-08-28,0,,,,,,
+N0267,C3561,https://proclamadelpacifico.com/capturados-dos-presuntos-autores-del-atentado-contra-estacion-melendez/,Proclama,2025-07-21,0,,,,,,
+N0268,C3682,https://proclamadelpacifico.com/estados-unidos-administra-narcotrafico-colombia-lo-combate/,Proclama,2025-12-11,0,,,,,,
+N0269,C2869,https://proclamadelpacifico.com/rechazan-amenazas-contra-periodistas-del-valle-del-cauca/,Proclama,2019-08-06,0,,,,,,
+N0270,C3440,https://proclamadelpacifico.com/llegan-inhibidores-de-drones-para-seguridad-en-el-valle/,Proclama,2024-07-30,0,,,,,,
+N0271,C2679,https://proclamadelpacifico.com/secuestro-en-caldono/,Proclama,2017-07-24,1,Secuestro,Caldono,19137,Sí,,2017-07
+N0272,C3503,https://proclamadelpacifico.com/policia-sostiene-que-disidencia-farc-secuestro-a-lyan-jose/,Proclama,2025-05-07,0,,,,,,
+N0273,C3542,https://proclamadelpacifico.com/tension-en-municipios-del-valle-del-cauca-por-presencia-armada-y-amenazas-a-comerciantes/,Proclama,2025-06-24,0,,,,,,
+N0274,C3612,https://proclamadelpacifico.com/enfrentamiento-armado-dejo-dos-muertos-en-el-norte-del-cauca/,Proclama,2025-08-26,1,Acciones bélicas,Corinto,19212,Sí,,2025-08
+N0275,C3062,https://proclamadelpacifico.com/disidencia-las-farc-irrumpio-amenazas-libano-tolima/,Proclama,2017-02-22,0,,,,,,
+N0276,C2839,https://proclamadelpacifico.com/cooperacion-internacional-apoya-a-victimas-de-minas-antipersonal-en-el-cauca/,Proclama,2019-02-21,0,,,,,,
+N0277,C3413,https://proclamadelpacifico.com/alcalde-de-silvia-clama-por-ayuda-humanitaria-ante-enfrentamientos-armados/,Proclama,2024-02-03,1,Acciones bélicas,Silvia,19743,Sí,,2024-02
+N0278,C3048,https://proclamadelpacifico.com/fiscalia-debe-investigar-amenazas-en-contra-de-los-periodistas-de-rcn-radio/,Proclama,2018-07-18,0,,,,,,
+N0279,C3790,https://proclamadelpacifico.com/familias-de-el-carmelo-reciben-ayudas-tras-atentado/,Proclama,2026-07-08,0,,,,,,
+N0280,C3826,https://proclamadelpacifico.com/eln-libera-a-adolescente-de-17-anos-en-cauca/,Proclama,2026-10-25,1,Secuestro,Inzá,19355,Sí,,2026-10
+N0281,C3347,https://proclamadelpacifico.com/el-periodismo-esta-secuestrado-por-la-ficcion/,Proclama,2023-03-24,0,,,,,,
+N0282,C2539,https://proclamadelpacifico.com/destruyen-dos-artefactos-explosivos-silvia-cauca/,Proclama,2016-04-15,0,,,,,,
+N0283,C3797,https://proclamadelpacifico.com/nueva-masacre-golpea-al-gobierno-propio-del-pueblo-nasa/,Proclama,2026-08-02,0,,,,,,
+N0284,C2791,https://proclamadelpacifico.com/en-toribio-detectan-vehiculos-robados-y-de-secuestrados/,Proclama,2018-07-31,0,,,,,,
+N0285,C3068,https://proclamadelpacifico.com/27-octubre-se-instalara-mesa-dialogos-gobierno-eln-quito/,Proclama,2016-10-11,0,,,,,,
+N0286,C3627,https://proclamadelpacifico.com/nuevas-medidas-de-seguridad-tras-recientes-ataques-armados/,Proclama,2025-09-16,0,,,,,,
+N0287,C2966,https://proclamadelpacifico.com/unificacion-de-esfuerzos-para-capturar-a-homicidas-de-5-jovenes-en-cali/,Proclama,2020-08-13,0,,,,,,
+N0288,C3718,https://proclamadelpacifico.com/confirman-secuestro-de-la-senadora-aida-quilcue-en-el-oriente-del-cauca/,Proclama,2026-02-10,1,Secuestro,Inzá,19355,Sí,,2026-02
+N0289,C2923,https://proclamadelpacifico.com/siete-muertos-en-atentado-terrorista-en-el-sur-del-cauca/,Proclama,2020-02-18,1,Atentado terrorista,Rosas,19622,Sí,,2020-02
+N0290,C3580,https://proclamadelpacifico.com/conmocion-en-pradera-por-asesinato-de-estudiante-al-interior-de-su-colegio/,Proclama,2025-08-08,0,,,,,,
+N0291,C3623,https://proclamadelpacifico.com/a-donde-van-los-desaparecidos/,Proclama,2025-09-11,0,,,,,,
+N0292,C2988,https://proclamadelpacifico.com/los-asesinos-siguen-sueltos-en-el-cauca/,Proclama,2020-10-22,0,,,,,,
+N0293,C2841,https://proclamadelpacifico.com/cuatro-personas-asesinadas-en-miranda/,Proclama,2019-03-05,0,,,,,,
+N0294,C3116,https://proclamadelpacifico.com/a-la-carcel-hombre-senalado-de-atentado-a-la-policia-en-quilichao/,Proclama,2021-02-06,0,,,,,,
+N0295,C2610,https://proclamadelpacifico.com/proceso-paz-eln-participacion-ciudadana-campo-hurtado/,Proclama,2016-11-29,0,,,,,,
+N0296,C3477,https://proclamadelpacifico.com/ofrecen-recompensa-por-responsables-de-doble-homicidio-en-buga/,Proclama,2025-03-25,0,,,,,,
+N0297,C2933,https://proclamadelpacifico.com/comunidades-indigenas-denunciaron-hostigamientos-armados/,Proclama,2020-04-05,1,Acciones bélicas,Corinto,19212,Sí,,2020-04
+N0298,C3280,https://proclamadelpacifico.com/recompensa-de-50-millones-por-informacion-sobre-homicidas/,Proclama,2022-04-09,0,,,,,,
+N0299,C3138,https://proclamadelpacifico.com/a-la-carcel-por-masacre-en-argelia/,Proclama,2021-04-04,0,,,,,,
+N0300,C2739,https://proclamadelpacifico.com/doble-homicidio-de-lideres-sociales-en-guapi/,Proclama,2018-02-10,1,Asesinato selectivo,Guapí,19318,Sí,,2018-02
+N0301,C3027,https://proclamadelpacifico.com/alcalde-cajibio-rechaza-asesinato-docente-exige-justicia/,Proclama,2016-04-26,1,Asesinato selectivo,Cajibío,19130,Sí,,2016-04
+N0302,C2596,https://proclamadelpacifico.com/nuevas-amenazas-daniel-coronell-atentado-periodismo-colombiano/,Proclama,2016-10-31,0,,,,,,
+N0303,C2765,https://proclamadelpacifico.com/unidad-para-las-victimas-confirma-atentado-terrorista-en-quilichao/,Proclama,2018-05-23,1,Atentado terrorista,Santander de Quilichao,19698,Sí,,2018-05
+N0304,C3207,https://proclamadelpacifico.com/donde-estan-los-desaparecidos/,Proclama,2021-08-31,0,,,,,,
+N0305,C2974,https://proclamadelpacifico.com/esclareceran-masacre-de-el-tambo-y-asesinato-en-suarez/,Proclama,2020-08-27,0,,,,,,
+N0306,C2930,https://proclamadelpacifico.com/asesinaron-a-dos-hermanos-en-el-tambo/,Proclama,2020-03-28,1,Asesinato selectivo,El Tambo,19256,Sí,,2020-03
+N0307,C3808,https://proclamadelpacifico.com/continua-desaparecida-joven-de-22-anos-en-cajibio-cauca/,Proclama,2026-08-27,0,,,,,,
+N0308,C3739,https://proclamadelpacifico.com/tres-meses-despues-del-crimen-en-el-hospital-de-villa-rica-la-justicia-captura-al-presunto-asesino/,Proclama,2026-04-02,0,,,,,,
+N0309,C3334,https://proclamadelpacifico.com/a-prision-mujer-que-habria-coordinado-secuestro-de-un-familiar/,Proclama,2023-01-18,0,,,,,,
+N0310,C2560,https://proclamadelpacifico.com/vuelven-las-amenazas-dirigentes-indigenas/,Proclama,2016-05-27,1,Otro hecho del conflicto,Caloto,19142,Sí,,2016-05
+N0311,C3236,https://proclamadelpacifico.com/gobernadora-exige-condena-ejemplar-para-asesino-de-bebe-en-palmira/,Proclama,2021-11-03,0,,,,,,
+N0312,C3196,https://proclamadelpacifico.com/asesinado-policia-en-bogota-y-otro-quedo-gravemente-herido/,Proclama,2021-08-11,0,,,,,,
+N0313,C2834,https://proclamadelpacifico.com/dos-asesinatos-mas-en-corinto/,Proclama,2019-01-28,1,Asesinato selectivo,Corinto,19212,Sí,,2019-01
+N0314,C3591,https://proclamadelpacifico.com/alerta-por-amenazas-contra-mandatarios-regionales/,Proclama,2025-08-20,0,,,,,,
+N0315,C3234,https://proclamadelpacifico.com/asesinan-a-guarda-de-seguridad-por-robarle-el-arma-de-dotacion/,Proclama,2021-10-29,0,,,,,,
+N0316,C2703,https://proclamadelpacifico.com/participacion-activa-de-alcaldesas-en-proceso-de-negociacion-entre-el-gobierno-y-el-eln/,Proclama,2017-10-12,0,,,,,,
+N0317,C3172,https://proclamadelpacifico.com/fallecio-otra-victima-del-ataque-armado-en-quilichao/,Proclama,2021-06-07,1,Masacre,Santander de Quilichao,19698,Sí,,2021-06
+N0318,C2553,https://proclamadelpacifico.com/los-quipitos-explosivos-los-besos-franceses/,Proclama,2016-05-14,0,,,,,,
+N0319,C3215,https://proclamadelpacifico.com/amenazan-de-muerte-a-lider-social-de-llano-verde-en-cali/,Proclama,2021-09-20,0,,,,,,
+N0320,C3053,https://proclamadelpacifico.com/gustavo-bell-jefe-negociador-del-gobierno-eln/,Proclama,2017-12-20,0,,,,,,
+N0321,C3241,https://proclamadelpacifico.com/otros-dos-indigenas-fueron-asesinados-en-caldono/,Proclama,2021-12-01,0,,,,,,
+N0322,C2518,https://proclamadelpacifico.com/detienen-humberto-arias-jr-homicidio-disputa-herencia/,Proclama,2016-03-04,0,,,,,,
+N0323,C2989,https://proclamadelpacifico.com/feliciano-valencia-denuncio-atentado-contra-su-vida/,Proclama,2020-10-29,1,Otro hecho del conflicto,No se menciona,,Sí,,2020-10
+N0324,C3356,https://proclamadelpacifico.com/padilla-ya-no-es-un-remanso-de-paz-continuan-asesinatos/,Proclama,2023-05-06,0,,,,,,
+N0325,C3459,https://proclamadelpacifico.com/gobernadora-ofrece-recompensa-para-capturar-responsables-de-ataque-en-florida/,Proclama,2025-01-10,0,,,,,,
+N0326,C2538,https://proclamadelpacifico.com/tres-guerrilleros-del-eln-fueron-abatidos-operativo-del-ejercito/,Proclama,2016-04-11,0,,,,,,
+N0327,C3070,https://proclamadelpacifico.com/pacifico-sigue-siendo-la-region-mas-desplazados-colombia/,Proclama,2016-06-20,0,,,,,,
+N0328,C3091,https://proclamadelpacifico.com/fue-liberado-el-agronomo-espanol-secuestrado/,Proclama,2020-12-08,1,Secuestro,Toribío,19821,Sí,,2020-12
+N0329,C3492,https://proclamadelpacifico.com/policia-neutraliza-volqueta-con-280-kilos-de-explosivos-en-palmira/,Proclama,2025-04-28,0,,,,,,
+N0330,C3382,https://proclamadelpacifico.com/asesinada-en-cali-luz-mery-tristan/,Proclama,2023-08-06,0,,,,,,
+N0331,C2742,https://proclamadelpacifico.com/continua-hostigamiento-a-la-prensa-calena/,Proclama,2018-02-14,0,,,,,,
+N0332,C3865,https://www.periodicolacampana.com/condenado-homicida-de-tres-lideres-sociales-en-el-cauca/,La Campana,2018-07-10,0,,,,,,
+N0333,C3838,https://www.periodicolacampana.com/el-cauca-condena-asesinato-de-la-nina-yuliana-andrea-samboni/,La Campana,2016-12-07,0,,,,,,
+N0334,C4013,https://www.periodicolacampana.com/disidencias-de-las-farc-destruyeron-estacion-de-policia-y-oficina-del-banco-agrario-en-morales/,La Campana,2024-05-20,1,Atentado terrorista,Morales,19473,Sí,,2024-05
+N0335,C3918,https://www.periodicolacampana.com/entidades-caucanas-rechazan-atentado-criminal-que-cobro-la-vida-de-indigenas-de-tacueyo/,La Campana,2019-10-30,1,Masacre,Toribío,19821,Sí,,2019-10
+N0336,C3987,https://www.periodicolacampana.com/a-la-carcel-lider-indigena-por-ingreso-violento-a-predio-hurto-y-desplazamiento-forzado/,La Campana,2023-01-04,0,,,,,,
+N0337,C4010,https://www.periodicolacampana.com/el-gusano-cachon-amenaza-cultivos-de-yuca-en-el-norte-del-cauca/,La Campana,2024-03-06,0,,,,,,
+N0338,C4026,https://www.periodicolacampana.com/cuatro-horas-y-media-tiempo-que-una-persona-tiene-para-salvar-su-vida-ante-ataque-cerebrovascular/,La Campana,2024-09-18,0,,,,,,
+N0339,C3936,https://www.periodicolacampana.com/capturados-ocho-integrantes-del-eln-vinculados-al-atentado-contra-la-escuela-general-santander/,La Campana,2020-07-02,0,,,,,,
+N0340,C3841,https://www.periodicolacampana.com/con-amenazas-pretenden-frenar-rehabilitacion-vial-en-sector-de-popayan/,La Campana,2017-03-06,0,,,,,,
+N0341,C4065,https://www.periodicolacampana.com/por-negativa-de-urbaser-a-la-extorsion-del-eln-popayan-esta-en-medio-de-la-basura/,La Campana,2026-05-23,1,Daño a bienes civiles,Popayán,19001,Sí,,2026-05
+N0342,C4062,https://www.periodicolacampana.com/autoridades-investigan-explosion-en-establecimiento-comercial-del-barrio-la-esmeralda-de-popayan/,La Campana,2026-05-19,1,Daño a bienes civiles,Popayán,19001,Sí,,2026-05
+N0343,C4044,https://www.periodicolacampana.com/recompensa-por-responsables-de-ataque-terrorista-en-el-barrio-el-mirador-de-popayan/,La Campana,2025-05-05,1,Acciones bélicas,Popayán,19001,Sí,,2025-05
+N0344,C4068,https://www.periodicolacampana.com/alarma-en-el-cauca-por-secuestro-de-dos-jovenes-mujeres-empresarias/,La Campana,2026-07-14,0,,,,,,
+N0345,C4005,https://www.periodicolacampana.com/colombia-celebra-la-liberacion-de-luis-manuel-diaz-y-exige-la-libertad-de-los-demas-secuestrados/,La Campana,2023-11-09,0,,,,,,
+N0346,C3898,https://www.periodicolacampana.com/en-popayan-fue-capturado-universitario-en-flagrancia-con-explosivos/,La Campana,2019-03-29,0,,,,,,
+N0347,C4053,https://www.periodicolacampana.com/en-timbio-se-registraron-este-13-de-noviembre-dos-nuevas-acciones-delictivas-con-drones/,La Campana,2025-11-14,1,Acciones bélicas,Timbío,19807,Sí,,2025-11
+N0348,C4050,https://www.periodicolacampana.com/luego-de-nueve-dias-de-secuestro-fueron-liberados-contratistas-de-la-gobernacion-del-cauca/,La Campana,2025-07-25,1,Secuestro,López de Micay,19418,Sí,,2025-07
+N0349,C3847,https://www.periodicolacampana.com/emboscada-a-patrulla-de-la-policia-revivio-epocas-de-violencia-en-el-cauca/,La Campana,2017-10-02,1,Acciones bélicas,Miranda,19455,No,2017-09,2017-09
+N0350,C4014,https://www.periodicolacampana.com/ante-violencia-en-el-cauca-gobierno-anuncia-ofensiva-inversion-y-recompensas-por-cabecillas-de-disidencias/,La Campana,2024-05-21,0,,,,,,
+N0351,C3856,https://www.periodicolacampana.com/por-presunto-auto-atentado-fiscalia-solicito-audiencia-de-imputacion-contra-defensora-dh/,La Campana,2018-02-09,0,,,,,,
+N0352,C3952,https://www.periodicolacampana.com/judicializado-presunto-cabecilla-de-red-de-extorsiones-y-homicidios-de-grupo-residual-en-cauca/,La Campana,2021-01-29,0,,,,,,
+N0353,C4105,https://proclamadelpacifico.com/76105/,Proclama,2016-02-13,0,,,,,,
+N0354,C4093,https://www.eltiempo.com/archivo/documento/CMS-16830334,El Tiempo,2017-02-27,1,Asesinato selectivo,Corinto,19212,Sí,,2017-02
+N0355,C4101,https://proclamadelpacifico.com/76248/,Proclama,2016-02-17,0,,,,,,

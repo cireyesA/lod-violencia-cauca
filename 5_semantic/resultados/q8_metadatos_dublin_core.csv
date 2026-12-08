@@ -1,0 +1,29 @@
+elemento,valor
+conformsTo,https://www.w3.org/TR/vocab-dcat-3/
+creator,https://orcid.org/0009-0008-9841-6747
+description,"El conjunto de datos identifica noticias de prensa sobre hechos de violencia armada ocurridos en el departamento del Cauca (Colombia) entre el 1 de enero de 2016 y el 31 de octubre de 2026, y reúne 4.108 noticias candidatas procedentes de tres medios de comunicación, junto con una muestra de 355 noticias etiquetadas manualmente con su relevancia, la modalidad del hecho según el CNMH, el municipio con su código DIVIPOLA y el mes en que tuvo lugar. No incluye el texto de las noticias."
+format,application/pdf
+format,application/x-ipynb+json
+format,text/csv
+format,text/markdown
+identifier,https://doi.org/10.5281/zenodo.24040936
+issued,2026
+language,es
+license,https://creativecommons.org/licenses/by/4.0/
+publisher,https://zenodo.org
+relation,https://micrositios.centrodememoriahistorica.gov.co/observatorio/wp-content/uploads/2020/11/Anexo-N-01-Marco-conceptual-OMC-09112020docx.pdf
+rights,"CC BY 4.0. La licencia cubre los archivos del paquete y no el contenido de las noticias enlazadas, que sigue sujeto a los términos de uso de cada medio."
+source,https://proclamadelpacifico.com
+source,https://www.eltiempo.com
+source,https://www.periodicolacampana.com
+spatial,https://cireyesa.github.io/lod-violencia-cauca/id/departamento/19
+subject,CNMH
+subject,noticias de prensa
+subject,Colombia
+subject,violencia armada
+subject,etiquetado manual
+subject,conflicto armado
+subject,Cauca
+temporal,2016-01-01/2026-10-31
+title,"Noticias sobre violencia armada en el Cauca, Colombia (2016-2026): corpus de candidatas y etiquetas manuales"
+type,http://purl.org/dc/dcmitype/Dataset
